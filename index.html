@@ -1,0 +1,1604 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><meta name="application-version" content="3.0.21"><script>if(localStorage.getItem("jd-screen-lock"))document.documentElement.dataset.locked=""</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101725"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" href="icon-192.png"><style>:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);--surface:#1b1a18;--line:#35312b;--muted:#c0b8aa;--accent:#d1b37c;--work:#e2c995;--rest:#b4d0b5;--leave:#c9c9c6;--event:#dec4a1}*{box-sizing:border-box}body{margin:0;line-height:1.55}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);background:var(--button);color:inherit;border-radius:10px;padding:8px 13px;min-height:42px}button:hover{background:var(--hover)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.primary{background:var(--accent);color:var(--on-accent);font-weight:750;border-color:transparent}.primary:hover{background:var(--accent-hover)}.quiet{background:transparent}.top{border-bottom:1px solid var(--line);background:var(--top)}.top-inner,main{width:min(1220px,100%);margin:auto;padding-inline:clamp(14px,4vw,42px)}.top-inner,.brand,.intro,.toolbar,.actions,.dialog-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.top-inner{min-height:76px}.brand{justify-content:flex-start}.brand img{border-radius:12px}.brand strong{font-size:1.25rem;display:block}.brand small{color:var(--muted)}main{padding-block:30px 44px}.intro{margin-bottom:24px;flex-wrap:wrap;gap:14px}h1,h2,p{margin:0}h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin-top:5px}h2{font-size:1.2rem}.accent{color:var(--accent);font-weight:650}.muted,small{color:var(--muted)}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(250px,315px);gap:16px;align-items:start}.panel{border:1px solid var(--line);background:var(--surface);border-radius:18px;overflow:hidden}.toolbar,.controls,.legend,.details{padding:16px}.controls{padding-block:0 12px}.segmented{display:inline-flex;background:var(--inset);border:1px solid var(--line);border-radius:11px;padding:3px;gap:2px}.segmented button{background:transparent;border:0;min-height:33px;padding:4px 14px;color:var(--muted)}.segmented button[aria-pressed=true]{background:var(--selected);color:var(--accent)}.nav{font-size:1.3rem;min-width:40px;padding:0}.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line)}.weekday{text-align:center;color:var(--muted);font-size:.875rem;padding:8px 0}.cell,.blank{min-height:88px;border:0;border-top:1px solid var(--line);border-inline-end:1px solid var(--line);border-radius:0;min-width:0}.cell{display:flex;align-items:flex-start;flex-direction:column;gap:2px;background:transparent;padding:8px;text-align:start}.cell:nth-child(7n),.blank:nth-child(7n){border-inline-end:0}.blank{background:var(--inset)}.cell.selected,.row.selected{background:var(--selected);box-shadow:inset 0 0 0 1px var(--accent)}.day-number{font-size:1.05rem;font-weight:730;line-height:1.25}.cell[aria-current=date] .day-number{color:var(--accent)}.day-hijri{color:var(--muted);font-size:.83rem;white-space:nowrap;max-width:100%;overflow:hidden}.markers{display:flex;gap:5px;margin-top:auto;padding-top:4px}.legend{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:6px 16px;color:var(--muted);font-size:.875rem}.legend span{display:inline-flex;gap:6px;align-items:center}i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--event)}.work{color:var(--work)}.rest{color:var(--rest)}.leave{color:var(--leave)}.event{color:var(--event)}i.work,i.rest,i.leave,i.event{background:currentColor}aside{display:grid;gap:16px}.details .muted{font-size:.9rem;margin-top:4px}.entry,.empty{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}.entry p{overflow-wrap:anywhere;white-space:pre-wrap}.entry button{width:100%;text-align:start;background:var(--button);overflow-wrap:anywhere}.entry b{color:var(--accent)}.row{display:flex;width:100%;align-items:center;justify-content:space-between;gap:10px;text-align:start;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;padding:11px 16px}.row small{display:block}.row-status{text-align:end;font-size:.875rem}dialog{width:min(500px,calc(100% - 24px));max-height:92dvh;background:var(--surface);border:1px solid var(--line);border-radius:18px;color:inherit;padding:20px}dialog::backdrop{background:#000a}.close{min-width:42px;font-size:1.2rem}.dialog-head{margin-bottom:10px}dialog p+p{margin-top:10px}label{display:block;font-weight:620;margin-top:12px;min-width:0}input,select,textarea{display:block;width:100%;min-width:0;margin-top:5px;padding:8px;background:var(--inset);border:1px solid var(--line);color:inherit;border-radius:9px;min-height:44px}textarea{resize:vertical}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.form-actions{justify-content:flex-start;margin-top:17px;flex-wrap:wrap}.danger{color:#ffaaa4}.empty{color:var(--muted)}#toast{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));inset-inline-start:18px;background:var(--surface);padding:10px 16px;border:1px solid var(--accent);border-radius:12px;max-width:calc(100% - 36px)}[hidden]{display:none!important}@media(max-width:780px){.layout{grid-template-columns:1fr}.cell,.blank{min-height:72px}.toolbar,.controls,.details,.legend{padding-inline:12px}}@media(max-width:420px){.cell{padding:5px 3px}.weekday{font-size:.77rem}.day-hijri{font-size:.74rem}.toolbar .actions{gap:4px}.nav{min-width:30px}.intro .actions{width:100%;justify-content:flex-start}}
+
+.privacy{margin-top:18px;font-size:.875rem}.day-list{max-height:590px;overflow:auto}
+
+:root{--bg:#131211;--text:#ece8df;--top:#161513;--inset:#171614;--button:#25221e;--hover:#302b24;--selected:#383025;--on-accent:#211a11;--accent-hover:#dfc392;--official:#c3cec0;--intro-start:#22201b;--intro-end:#1a1916;--danger:#e5a6a0;background:var(--bg)}
+:root[data-theme=teal]{--bg:#0c1a1b;--text:#f2fffd;--surface:#11282b;--top:#102325;--inset:#0b2023;--line:#315255;--muted:#b7d3d0;--button:#173b40;--hover:#205057;--selected:#1e454b;--accent:#9be5d4;--accent-hover:#bdf5e8;--on-accent:#102d29;--official:#9cd9ff;--intro-start:#17464b;--intro-end:#153338;--work:#e2c995;--rest:#b4d0b5;--leave:#c9c9c6;--event:#efb17e}
+:root[data-theme=light]{color-scheme:light;--bg:#edf2fc;--text:#172745;--surface:#fff;--top:#f8faff;--inset:#f0f4fd;--line:#ced8f0;--muted:#496285;--button:#edf2ff;--hover:#e1e9fc;--selected:#e3eaff;--accent:#314c99;--accent-hover:#263a78;--on-accent:#fff;--official:#185d9d;--work:#70521f;--rest:#305e3f;--leave:#555b60;--event:#914718;--intro-start:#e2eaff;--intro-end:#f2f6ff;--danger:#ad303d}
+body{min-height:100vh}.intro{border:1px solid var(--line);padding:clamp(16px,3vw,32px);border-radius:22px;background:linear-gradient(115deg,var(--intro-end),var(--intro-start));min-height:133px}.top-inner{min-height:72px}.brand img{border:1px solid var(--line)}.controls{display:flex;align-items:center;justify-content:space-between;gap:6px}.controls .quiet{font-size:.875rem;min-height:36px;padding:4px 9px}.cell{position:relative}.cell-event{color:var(--official);font-size:.77rem;max-width:100%;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.official{color:var(--official)}i.official{background:currentColor}.entry .official-event{border-inline-start:3px solid var(--official)}.entry .official-event:hover{background:var(--hover)}#upcoming{max-height:560px;overflow:auto;padding-inline-end:2px}.danger{color:var(--danger)}a{color:var(--accent)}#officialLink{display:inline-block;margin-top:12px}.field-note{margin-top:10px;font-size:.875rem}.choice{display:flex;gap:8px;align-items:center;font-weight:500}.choice input{width:18px;height:18px;min-height:auto;accent-color:var(--accent);margin:0}.choice span{display:block}fieldset{border:1px solid var(--line);border-radius:10px;margin:12px 0 0;padding:10px}#daysOptions{display:grid;grid-template-columns:repeat(auto-fit,minmax(95px,1fr));gap:5px 10px}#daysOptions .choice{margin:0}#toast{z-index:2}dialog .field-note{margin-top:12px}.row-status{max-width:49%;overflow-wrap:anywhere}
+@media(max-width:600px){.cell-event{display:none}.intro{margin-bottom:14px}.top-inner,.brand{gap:7px}.top-inner .actions{gap:4px}.top-inner button{padding:5px 8px;font-size:.875rem}.brand img{width:36px;height:36px}.brand small{font-size:.72rem}.weekday{white-space:nowrap}}
+
+/* Week-by-week schedule */
+.month-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:4px 16px 16px}
+.month-stat{background:var(--inset);border:1px solid var(--line);border-block-start:3px solid var(--status);border-radius:12px;display:flex;flex-direction:column;gap:2px;padding:8px 11px;min-width:0}
+.month-stat strong{color:var(--status);font-size:1.55rem;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.month-stat span{font-size:.85rem;font-weight:650;color:var(--text)}
+.stat-work,.chip-work,[data-status=work]{--status:var(--work)}
+.stat-rest,.chip-rest,[data-status=rest]{--status:var(--rest)}
+.stat-leave,.chip-leave,[data-status=leave]{--status:var(--leave)}
+.stat-official,.chip-official{--status:var(--official)}
+.chip-event{--status:var(--event)}
+.schedule-board{display:grid;gap:14px;padding:0 16px 18px}
+.schedule-week{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--inset)}
+.schedule-week-title{font-size:.88rem;font-weight:700;color:var(--muted);padding:7px 12px;margin:0;border-bottom:1px solid var(--line)}
+.schedule-days{display:grid;gap:5px;padding:6px}
+.schedule-month .schedule-days{grid-template-columns:repeat(7,minmax(0,1fr))}
+.schedule-day{display:flex;flex-direction:column;align-items:stretch;gap:7px;min-height:115px;min-width:0;padding:7px 5px 6px;text-align:start;background:var(--surface);border:1px solid var(--line);border-block-start:3px solid var(--status,var(--line));border-radius:9px;overflow:hidden}
+.schedule-day[data-status]:not([data-status=none]){background:color-mix(in srgb,var(--surface) 91%,var(--status))}
+.schedule-day:hover,.schedule-day[data-status]:not([data-status=none]):hover{background:var(--hover)}
+.schedule-day[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px}
+.schedule-day[aria-current=date] .schedule-number{color:var(--accent)}
+.schedule-dates,.schedule-civil,.schedule-chips{display:flex;min-width:0}
+.schedule-dates,.schedule-chips{flex-direction:column;gap:3px}
+.schedule-civil{align-items:baseline;gap:3px;flex-wrap:wrap}
+.schedule-number{font-size:1.16rem;line-height:1;font-weight:850}
+.schedule-weekday,.schedule-hijri{font-size:.74rem;color:var(--muted);line-height:1.3}
+.schedule-chip{display:flex;min-width:0;flex-direction:column;gap:2px;padding:4px 5px;line-height:1.2;overflow-wrap:anywhere;font-size:.76rem;font-weight:740;color:var(--status);background:color-mix(in srgb,var(--surface) 82%,var(--status));border-radius:5px;border-inline-start:2px solid var(--status)}
+.schedule-chip-title{overflow-wrap:anywhere}.schedule-hours{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:.72rem;align-self:flex-start}
+.overnight-label{font-size:.72rem;font-weight:530}
+.schedule-list .schedule-day{display:grid;grid-template-columns:minmax(88px,.7fr) minmax(0,1.3fr);min-height:63px;padding:8px 12px;align-items:center;gap:8px;border-block-start-width:1px;border-inline-start:4px solid var(--status,var(--line))}
+.schedule-list .schedule-days{gap:5px}.schedule-list .schedule-chip{font-size:.85rem}.schedule-list .schedule-hours{font-size:.81rem}
+.event-timing{display:flex;gap:6px;align-items:center;justify-content:space-between;margin-top:6px;flex-wrap:wrap}
+.event-countdown{font-size:.82rem;font-weight:720;color:var(--accent)}
+.event-timing .alarm-button,#soundStatus{width:auto;min-height:34px;padding:4px 7px;font-size:.78rem}
+.event-timing .alarm-set{color:var(--work);border-color:var(--work)}
+.upcoming-head{margin-bottom:0}.upcoming-head button:disabled{color:var(--work);cursor:default}
+@media(max-width:1080px){.layout{grid-template-columns:minmax(0,1fr)}aside{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){
+  .schedule-month .schedule-days{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .schedule-month .schedule-blank{display:none}
+  .schedule-day{min-height:104px;padding:9px}
+  .schedule-civil{gap:5px}.schedule-number{font-size:1.3rem}
+  .schedule-chip{font-size:.85rem}.schedule-hours,.overnight-label{font-size:.78rem}
+  .month-stats{grid-template-columns:repeat(2,minmax(0,1fr));padding-inline:12px}
+  .schedule-board{padding-inline:12px}aside{grid-template-columns:1fr}
+}
+
+/* Work workspace */
+.workspace-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:18px}
+.workspace-tabs button{font-weight:700;min-height:42px}
+.work-hero{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:clamp(17px,3vw,28px);background:linear-gradient(120deg,var(--intro-end),var(--intro-start));border:1px solid var(--line);border-radius:21px;margin-bottom:12px}
+.work-hero h1{margin:0 0 6px;overflow-wrap:anywhere}
+.work-hero .primary{flex:none}
+.work-overview{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.work-tile{display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;padding:14px 17px;border:1px solid var(--line);border-inline-start:4px solid var(--status,var(--line));border-radius:14px;background:var(--surface)}
+.work-tile .work-text strong{font-size:clamp(1.12rem,3vw,1.45rem)}
+.work-kicker{color:var(--muted);font-size:.85rem;font-weight:650}
+.work-text{display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:0;overflow-wrap:anywhere}
+.work-text strong{color:var(--status,var(--text))}
+.work-time{white-space:nowrap;font-size:.92rem;font-variant-numeric:tabular-nums}
+.work-text small,.work-live{color:var(--muted);font-size:.78rem}
+.work-week .toolbar{align-items:center}
+#workWeekSummary{font-size:.88rem;line-height:1.4;margin-top:3px}
+.work-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;padding:2px 14px 11px}
+.work-day{display:flex;flex-direction:column;align-items:flex-start;min-height:129px;min-width:0;gap:4px;padding:9px 7px;text-align:start;border-block-start:3px solid var(--status,var(--line));background:var(--inset)}
+.work-day:hover{background:var(--hover)}
+.work-day[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:-2px;background:var(--selected)}
+.work-day[aria-current=date] .work-date{color:var(--accent)}
+.work-date{font-size:1.05rem;font-weight:800}
+.work-day .work-text strong{font-size:.87rem}
+.work-day .work-time{font-size:.78rem}
+.work-tweak{margin-top:auto;color:var(--accent);font-weight:650}
+.work-day-panel{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;border-top:1px solid var(--line);padding:13px 16px 16px;background:var(--inset)}
+.work-detail-label{display:grid;gap:2px;min-width:0}
+.work-detail-label p{overflow-wrap:anywhere}
+.work-detail-label .work-text{margin-top:5px}
+.work-detail-actions{justify-content:flex-start;flex-wrap:wrap}
+.phase-row{padding:10px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--inset)}
+.phase-row .dialog-head{margin:0}.phase-row .dialog-head button{min-height:33px;padding:3px 7px;font-size:.8rem}
+.phase-row label{margin-top:7px}
+@media(max-width:425px){
+  .workspace-header{align-items:stretch}
+  .workspace-tabs button,.workspace-header>.quiet{font-size:.76rem;padding:4px 7px}
+  .work-overview{gap:6px}
+  .work-tile{padding:10px}
+  .work-hero{align-items:flex-start;flex-direction:column;gap:9px}
+  .work-hero .primary{min-height:36px;font-size:.84rem}
+  .work-week .toolbar{align-items:flex-start;flex-wrap:wrap}
+}
+
+/* Four complete weeks, one row per week */
+.work-weeks{display:grid;gap:10px;padding:0 14px 14px;min-width:0}
+.work-week-row{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface);min-width:0}
+.work-week-row-head{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;align-items:baseline;padding:8px 10px}
+.work-week-row-head h3{display:flex;align-items:center;gap:7px;font-size:.9rem;margin:0;flex-wrap:wrap}
+.work-week-row-head p{font-size:.8rem}
+.week-current{font-size:.68rem;font-weight:700;color:var(--accent);background:var(--selected);padding:2px 6px;border-radius:5px}
+.work-weeks .work-strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;padding:0 7px 7px;overflow:visible}
+.work-weeks .work-day{min-height:108px}
+.work-compact-weekday,.work-compact-shift{display:none}
+@media(max-width:700px){
+  .work-weeks{padding-inline:7px;gap:8px}
+  .work-weeks .work-strip{gap:3px;padding-inline:4px;padding-block-end:4px}
+  .work-weeks .work-day{min-height:83px;gap:2px;padding:5px 1px 4px;align-items:center;text-align:center;border-radius:6px}
+  .work-full-weekday,.work-full-shift{display:none}
+  .work-compact-weekday{display:block;font-size:.69rem}
+  .work-compact-shift{display:grid;justify-items:center;gap:0;min-width:0;color:var(--status,var(--muted));font-size:.67rem;line-height:1.2}
+  .work-compact-shift span{direction:ltr;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .work-date{font-size:.92rem}
+  .work-tweak{font-size:.6rem}
+}
+
+/* Matte day cards rely on warm fills and readable labels. */
+:root{--special:#dec49b;--duty-fill:#2e281f;--rest-dim:#202a22;--leave-fill:#292928;--holiday:#b4cee8;--holiday-fill:#24303b}
+:root[data-theme=teal]{--duty-fill:#30291f;--rest-dim:#1c3127;--leave-fill:#292b2b;--holiday-fill:#203440}
+:root[data-theme=light]{--special:#8f4a16;--duty-fill:#f4ebd9;--rest-dim:#e3f0e5;--leave-fill:#eeefee;--holiday:#315b84;--holiday-fill:#e3edf8}
+.stat-special,.chip-special,[data-status=special]{--status:var(--special)}
+.special{color:var(--special)}
+.work-weeks .work-day,.schedule-day,.schedule-list .schedule-day{border:1px solid transparent;border-radius:8px;box-shadow:none}
+[data-status=work]{--day-fill:var(--duty-fill)}
+[data-status=rest]{--day-fill:var(--rest-dim)}
+[data-status=leave]{--day-fill:var(--leave-fill)}
+[data-status=special]{--day-fill:color-mix(in srgb,var(--surface) 92%,var(--status))}
+.work-weeks .work-day,.schedule-day[data-status]:not([data-status=none]){background:var(--day-fill,var(--inset))}
+.work-weeks .work-day:hover,.schedule-day[data-status]:hover{background:color-mix(in srgb,var(--day-fill,var(--surface)) 77%,var(--hover))}
+.work-weeks .work-day[aria-pressed=true],.schedule-day[data-status][aria-pressed=true]{outline:1px solid color-mix(in srgb,var(--accent) 58%,var(--surface));outline-offset:-1px;background:color-mix(in srgb,var(--day-fill,var(--surface)) 88%,var(--accent))}
+.chip-holiday{--status:var(--holiday)}
+.schedule-chip.chip-holiday,.work-holiday{background:var(--holiday-fill);color:var(--holiday)}
+.work-holiday{display:block;font-size:.72rem;line-height:1.25;max-width:100%;overflow-wrap:anywhere;border-radius:4px;padding:2px 4px}
+@media(max-width:700px){.work-holiday{font-size:.6rem;padding:2px}}
+.work-weeks .work-day:focus-visible,.schedule-day:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.work-week-row,.schedule-week{border-color:color-mix(in srgb,var(--surface) 55%,var(--line))}
+.work-tile{border-inline-start-width:2px;border-inline-start-color:color-mix(in srgb,var(--line) 72%,var(--status,var(--line)))}
+.month-stat{border-block-start-width:1px;border-block-start-color:color-mix(in srgb,var(--line) 72%,var(--status))}
+.schedule-chip{border-inline-start-width:1px;background:color-mix(in srgb,var(--surface) 91%,var(--status))}
+@media(max-width:700px){.work-weeks .work-day{border-radius:5px}}
+
+.leave-period{margin-block-start:9px;border-inline-start:3px solid var(--leave);padding:6px 9px;background:var(--inset);border-radius:5px;font-size:.85rem}
+.leave-cycle-label{color:var(--muted);font-weight:600}
+.work-compact-shift .leave-cycle-label{font-size:.61rem}
+.leave-week-count{display:block;color:var(--leave)}
+
+.entry .holiday-event,.work-detail-label .holiday-event{color:var(--holiday);background:var(--holiday-fill);border-inline-start-color:var(--holiday)}
+
+body{background:radial-gradient(ellipse at 90% 5%,#34302a 0,transparent 38%),radial-gradient(ellipse at 0 45%,#182a29 0,transparent 45%),#101113;background-attachment:fixed;min-height:100vh}
+[data-theme=teal] body{background:radial-gradient(ellipse at 90% 4%,#244744,transparent 45%),#101b1c}
+[data-theme=light] body{background:radial-gradient(ellipse at 90% 4%,#e7d9ba,transparent 50%),#f1f1ec}
+:root{--film:linear-gradient(145deg,#ffffff10,#ffffff04);--rim:#ffffff25;--lift:0 12px 35px #0004,inset 0 1px 1px #ffffff25;--jd-work:#dedfe2;--jd-rest:#353639;--jd-leave:#bfc4d0;--jd-holiday:#92bafb;--jd-weekend:#899ec0}
+[data-theme=light]{--film:linear-gradient(145deg,#ffffffbb,#ffffff6b);--rim:#59584c35;--lift:0 8px 28px #574b3214,inset 0 1px 1px #fff}
+.top{background:transparent}.top-inner,main{max-width:1110px}main{padding-bottom:120px}.brand strong{color:var(--accent);font-size:1.65rem}
+.panel,.work-hero,.work-overview>*,#daySheet,.work-week-row,.schedule-week{background:var(--film);border:1px solid var(--rim);box-shadow:var(--lift);border-radius:22px;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px)}
+.schedule-month .schedule-week{background:transparent;box-shadow:none;backdrop-filter:none;border:0}
+.schedule-month .schedule-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:3px}
+.schedule-month .schedule-week-title{display:none}.schedule-month{gap:0;padding:4px 9px 11px}
+.schedule-month .schedule-day,.work-weeks .work-day{--tone:#adb0b8;min-width:0;border-radius:14px;background:linear-gradient(150deg,color-mix(in srgb,var(--tone) 17%,transparent),color-mix(in srgb,var(--tone) 4%,transparent));border:1px solid color-mix(in srgb,var(--tone) 26%,transparent);box-shadow:inset 0 1px 1px #ffffff22,0 3px 8px #0002}
+.schedule-month .schedule-day[data-status],.work-weeks .work-day[data-status]{background:linear-gradient(150deg,color-mix(in srgb,var(--tone) 26%,transparent),color-mix(in srgb,var(--tone) 7%,transparent))}
+[data-status=work],[data-status=special]{--tone:var(--jd-work)!important}[data-status=rest]{--tone:var(--jd-rest)!important}[data-status=leave]{--tone:var(--jd-leave)!important}[data-status=none][data-weekend=true]{--tone:var(--jd-weekend)!important}[data-holiday=true]:not([data-status=leave]){--tone:var(--jd-holiday)!important}
+.schedule-month .schedule-day{align-items:center;text-align:center;min-height:100px;padding:7px 2px;gap:3px}.schedule-month .schedule-dates,.schedule-month .schedule-civil{display:flex;flex-direction:column;align-items:center;gap:0}.schedule-number{font-size:1.5rem}.schedule-month .schedule-chip{font-size:.68rem;line-height:1.3;overflow-wrap:anywhere}.schedule-month .schedule-chips{align-items:center}.schedule-month .schedule-hijri,.schedule-month .schedule-weekday{font-size:.67rem}.schedule-day.adjacent{opacity:.5}.schedule-day.month-edge{border-inline-start:2px solid var(--accent)}.schedule-day[aria-current=date]{border-color:var(--accent)}
+.bottom-tabs{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);z-index:8;width:min(94%,510px);display:flex;gap:2px;padding:5px;border-radius:34px;background:linear-gradient(145deg,#56586094,#1c1d22c7);border:1px solid #ffffff3d;box-shadow:0 12px 36px #0008,inset 0 1px 1px #ffffff35;backdrop-filter:blur(28px) saturate(170%);-webkit-backdrop-filter:blur(28px) saturate(170%)}
+.bottom-tabs button{flex:1;min-width:0;display:grid;justify-items:center;align-content:center;gap:2px;min-height:53px;padding:4px 2px;border:1px solid transparent;border-radius:28px;background:transparent;color:#e0e0e5;font-size:12px}.bottom-tabs svg{width:22px;height:22px}.bottom-tabs [aria-current=page]{background:linear-gradient(150deg,#ffffff30,#ffffff0c);border-color:#ffffff25;color:#f0d39a}
+[data-theme=light] .bottom-tabs{background:linear-gradient(145deg,#ffffffe0,#deded9c9)}[data-theme=light] .bottom-tabs button{color:#47473d}[data-theme=light] .bottom-tabs [aria-current=page]{background:#fff9;color:#714d12}
+.workspace-tabs{display:none}.workspace-header{justify-content:flex-end}.legend-row,.settings-actions,.color-list{display:flex;gap:10px;flex-wrap:wrap}.legend-row{padding:0 15px 16px;font-size:.76rem;color:var(--muted)}.legend-row i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-inline-end:4px}
+.setting-section,#seasonInfo,.extra-head{padding:18px}.setting-section{margin:12px 0}.setting-section h2{margin-bottom:12px}.color-list label{flex:1;min-width:105px}.color-list input{width:100%;height:36px;padding:2px}.season-figure{color:var(--accent);font-size:1.65rem;font-weight:700}.season-row{display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding:8px}.season-tag{display:inline-block;color:var(--accent);padding:3px 10px;border:1px solid var(--rim);border-radius:20px;margin:8px 0}.extra-head h1{font-size:1.75rem}.settings-actions button{background:var(--film)}.details summary{cursor:pointer;padding:10px 0}.inline-fin{width:100%;height:760px;border:0;display:block}#daySheet{background:var(--surface);max-height:85dvh;overflow:auto}.extra-date{max-width:240px}.work-hero{padding:16px}
+@media(max-width:700px){.schedule-month .schedule-days{grid-template-columns:repeat(7,minmax(0,1fr));gap:3px}.schedule-month .schedule-blank{display:block}.schedule-month .schedule-day{min-height:83px;border-radius:10px}.schedule-month .schedule-number{font-size:1.16rem}.schedule-month .schedule-chip{font-size:.59rem}.schedule-month{padding:2px 4px 8px}.top-inner,main{padding-inline:9px}.top-inner{flex-wrap:wrap;gap:6px}.top-inner .actions{gap:3px}.top-inner .actions button{font-size:.8rem;padding:5px}.work-weeks .work-day{border-radius:8px}.schedule-month .schedule-hours{white-space:normal}}
+.daily-card{margin:0 14px 12px;padding:15px;border-radius:19px;border:1px solid var(--rim);background:var(--film);box-shadow:inset 0 1px 1px #ffffff28}.day-tags{display:flex;gap:5px;flex-wrap:wrap}.day-tags .season-tag{margin:6px 0 0}.card-event{font-size:.85rem;margin-top:5px}.setting-section .settings-actions{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}.setting-section button{text-align:start}.extra-head h1,.brand strong{color:var(--accent)}#guideBody details{padding:12px 0;border-bottom:1px solid var(--rim)}#guideBody summary{cursor:pointer}#guideBody p{margin:5px 0 10px}.daily-card strong{font-size:1.25rem}#sheetInfo{padding-block:8px}.schedule-month .schedule-week{margin:0}.schedule-month .schedule-hijri{white-space:normal}.season-tag{font-size:.84rem}.layout[hidden],[hidden]{display:none!important}
+</style>
+<title>جدولي | تقويم العمل والمواعيد</title>
+<link rel="stylesheet" href="shell.css"><link rel="stylesheet" href="glass20.css"><link rel="stylesheet" href="liquid.css"><link rel="stylesheet" href="monthly.css">
+<link rel="stylesheet" href="signature.css"><link rel="stylesheet" href="v3.css"><link rel="stylesheet" href="studio-next.css"><link rel="stylesheet" href="flow-next.css"><link rel="stylesheet" href="moments-next.css"><link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="suite.css"><link rel="stylesheet" href="type.css"><link rel="stylesheet" href="iphone.css"><link rel="stylesheet" href="complete.css?v=silk1"></head>
+<body>
+<header class="top"><div class="top-inner"><div class="brand"><img src="icon-192.png" alt="" width="44" height="44"><div><strong>جدولي</strong><small>تقويم العمل والمواعيد</small></div></div><div class="actions"><button id="guide">اسألني</button><button id="appearance" class="quiet">المظهر</button><button id="install" class="quiet">تثبيت</button></div></div></header>
+<main>
+<div class="workspace-header">
+<div class="segmented workspace-tabs" aria-label="مساحات جدولي"><button id="workTab" aria-pressed="true">جدول العمل</button><button id="calendarTab" aria-pressed="false">التقويم والمواعيد</button></div>
+<div id="topActions" class="actions"><button id="feedTop">إضافة تقويم</button><button id="add" class="primary">＋ إضافة مناسبة</button></div>
+<p id="todayLine" hidden></p>
+</div>
+<section id="workSpace" aria-labelledby="workHeading">
+<div class="work-hero"><div><h1 id="workHeading">جدول العمل</h1><p id="workCycle" class="muted"></p></div><button id="configure" class="primary">إعداد العمل</button></div>
+
+<section id="workMonth" class="panel" aria-label="تقويم العمل الشهري">
+<div id="tryBar" hidden><strong id="trialLabel"></strong><div><button id="trialEdit">تعديل</button><button id="trialCancel">إلغاء</button><button class="primary" id="trialSave">حفظ الجدول</button></div></div>
+<header class="wm-top"><div><span id="wmPeriod"></span><h2 id="wmTitle" aria-live="polite"></h2><small id="wmHijri"></small><input id="wmPick" type="month" aria-label="اختيار شهر العمل"></div>
+<div><button id="workPrev" aria-label="الشهر السابق">›</button><button id="workNow">اليوم</button><button id="workNext" aria-label="الشهر التالي">‹</button></div></header>
+<div id="wmFrame"><div id="wmDays"></div></div><div class="jd-summary"><strong>ملخص الفترة</strong><span id="wmCount"></span></div><div id="wmStats"></div><div id="wmNote"></div><details id="wmWeeks"></details>
+</section>
+</section>
+<div id="calendarSpace" class="layout" hidden>
+<section class="panel calendar" aria-labelledby="month"><div class="toolbar"><div><h2 id="month"></h2><p id="hijriMonth" class="muted"></p></div><div class="actions"><input aria-label="انتقل إلى شهر وسنة" type="month" id="monthJump"><button id="now">اليوم</button><button id="prev" class="nav" aria-label="الشهر السابق">›</button><button id="next" class="nav" aria-label="الشهر التالي">‹</button></div></div>
+<div class="controls"><div class="segmented" aria-label="طريقة العرض"><button id="monthView" aria-pressed="true">شهري</button><button id="weekView" aria-pressed="false">أسبوعي</button><button id="listView" aria-pressed="false">يومي</button></div><button id="officialSettings" class="quiet"> المناسبات الرسمية</button></div>
+<div id="dailyCard" class="daily-card"></div><div id="monthStats" class="month-stats" aria-label="ملخص الشهر"></div>
+<div id="calendar"></div><div class="legend-row"><span><i style="background:var(--jd-work)"></i>عمل</span><span><i style="background:var(--jd-rest)"></i>راحة</span><span><i style="background:var(--jd-leave)"></i>إجازة</span><span><i style="background:var(--jd-holiday)"></i>عطلة رسمية</span></div>
+
+</section>
+<aside><section class="panel details"><h2 id="chosen"></h2><p id="chosenHijri" class="muted"></p><div id="dayDetails"></div></section></aside>
+</div>
+<section id="financeSpace" hidden><iframe id="fin" class="inline-fin" title="الراتب والالتزامات" src="finance.html"></iframe></section>
+<section id="climateSpace" hidden><div class="extra-head"><h1>التقويم المناخي</h1><label class="extra-date">اختر التاريخ<input id="seasonDate" type="date"></label></div><div id="seasonInfo" class="panel"></div></section>
+<section id="eventsSpace" hidden><header class="events-title"><h1>اليوم</h1><button class="primary" id="addUpcoming">إضافة مناسبة</button></header><section class="panel details"><div class="dialog-head upcoming-head"><h2>المناسبة القادمة</h2><button id="soundStatus" class="quiet">تفعيل صوت التنبيه</button></div><div id="upcoming"></div><button id="moreUpcoming" type="button" class="quiet" hidden>كل المواعيد القادمة</button></section></section>
+<section id="settingsSpace" hidden><div class="extra-head"><h1>الإعدادات</h1></div><div id="settingGroups"></div></section>
+<nav class="bottom-tabs" id="dock" aria-label="تبويبات جدولي"><button data-space="work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.8" y="7" width="18.4" height="14" rx="3"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a24 24 0 0 0 18 0"/></svg>العمل</button><button data-space="finance"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="15" rx="4"/><path d="M3 9h18m-6 4h6v4h-6a2 2 0 0 1 0-4Z"/></svg>الراتب</button><button data-space="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2"/></svg>التقويم</button><button data-space="climate"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="15" cy="8" r="4"/><path d="M8 20h9a4 4 0 0 0 0-8 6 6 0 0 0-11-1 4.5 4.5 0 0 0 2 9Z"/></svg>المناخي</button><button data-space="settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="m10 3 4 0 1 3 3 1 3 3v4l-3 1-1 3-3 3h-4l-1-3-3-1-3-3v-4l3-1 1-3z"/></svg>الإعدادات</button></nav>
+<dialog id="upcomingDialog"><div class="dialog-head"><h2>المواعيد القادمة</h2><button class="close" aria-label="إغلاق">×</button></div><div id="restUpcoming"></div></dialog><dialog id="daySheet" aria-label="بطاقة اليوم"><div class="dialog-head"><h2>بطاقة اليوم</h2><button class="close" aria-label="إغلاق">×</button></div><div id="sheetInfo"></div></dialog>
+<dialog id="guideDialog"><div class="dialog-head"><h2>اسألني</h2><button class="close" aria-label="إغلاق">×</button></div><div id="guideBody"></div></dialog>
+<dialog id="feedDialog"><form id="importCalendar"><div class="dialog-head"><h2>إضافة تقويم</h2><button type="button" class="close" aria-label="إغلاق">×</button></div><label>اسم التقويم<input name="name" required></label><label>رابط ICS<input name="url" type="url" placeholder="https://…"></label><label>أو ملف تقويم<input type="file" name="file" accept=".ics,text/calendar"></label><p class="muted">يستورد المناسبات ذات التواريخ المحددة. يحتاج الرابط إلى السماح بالقراءة من المتصفح.</p><button class="primary">استيراد</button><p id="importNote" role="status"></p><div id="feedList"></div></form></dialog>
+<footer class="privacy muted">تُحفظ إعدادات العمل ومواعيدك الشخصية على هذا الجهاز.</footer>
+</main>
+<dialog id="shiftDialog"><form id="shiftForm"><div class="dialog-head"><h2>العمل</h2><button type="button" class="close" aria-label="إغلاق">×</button></div>
+<label>اسم العمل <small>اختياري</small><input name="name" maxlength="50" placeholder="مثال: عملي أو اسم الجهة"></label>
+<label>طريقة العمل<select name="mode"><option value="shift">تناوب أيام العمل والراحة</option><option value="custom">دورة شفتات مخصّصة</option><option value="weeklyCycle">تناوب أسبوعي مخصص</option><option value="fortnight">أسبوعان دوام / أسبوعان راحة</option><option value="monthly">أيام محددة كل شهر</option><option value="manual">مرن بالتاريخ</option><option value="fixed">دوام رسمي ثابت</option><option value="flex">دوام مرن بأيام تختارها</option></select></label>
+<label>تاريخ بداية الجدول <small>ميلادي</small><input required type="date" name="start"></label>
+<div id="cycleWeeks" class="fields" hidden><label>أسابيع العمل<input name="onWeeks" type="number" min="1" max="52" value="1"></label><label>أسابيع الراحة<input name="offWeeks" type="number" min="1" max="52" value="1"></label></div><div id="rotationFields">
+<div class="fields"><label>أيام العمل<input type="number" name="work" min="1" max="365" value="2" required></label><label>أيام الراحة<input type="number" name="rest" min="1" max="365" value="2" required></label></div>
+<label>أول يوم في الدورة<select name="first"><option value="work">عمل</option><option value="rest">راحة</option></select></label>
+<label>اسم الشفت <small>اختياري</small><input name="shiftName" maxlength="40" placeholder="مثال: شفت ليلي"></label>
+</div>
+<fieldset id="weekdays" hidden><legend>أيام الدوام</legend><div id="daysOptions"></div></fieldset>
+<label id="monthlyFields" hidden>أرقام أيام الدوام في الشهر<input name="monthdays" placeholder="١، ٧، ١٥"></label><div class="fields"><label>نهاية الجدول (اختياري)<input type="date" name="end"></label><input type="hidden" name="workColor"><input type="hidden" name="restColor"></div><button type="button" id="previewRule">معاينة أسبوعين</button><p id="shiftPreview"></p><fieldset id="customCycle" hidden><legend>مراحل الدورة بالترتيب</legend><div id="cyclePhases"></div><button id="addPhase" type="button">＋ إضافة مرحلة</button></fieldset>
+<div class="fields" id="standardHours"><label>من الساعة<input type="time" name="from"></label><label>إلى الساعة<input type="time" name="to"></label></div>
+<p id="workError" class="danger field-note" role="alert" hidden></p>
+<p class="muted field-note">إذا كان وقت النهاية أسبق من البداية، ينتهي الدوام في اليوم التالي.</p>
+<div class="actions form-actions"><button type="submit" id="trialStart" class="primary">محاكاة على الجدول</button><button type="submit" id="normalSave">حفظ العمل</button><button id="addLeave" type="button">إضافة إجازة</button><button id="removeShift" type="button" class="danger">إزالة الجدول</button></div>
+</form></dialog>
+<dialog id="overrideDialog"><form id="overrideForm"><div class="dialog-head"><h2>تعديل يوم واحد</h2><button type="button" class="close" aria-label="إغلاق">×</button></div>
+<p id="overrideDate" class="muted"></p>
+<label>الحالة<select name="kind"><option value="work">استلام</option><option value="rest">راحة</option><option value="special">حالة خاصة</option></select></label>
+<label id="overrideSpecial" hidden>نوع الحالة<select name="special"><option value="training">تدريب</option><option value="remote">عمل عن بُعد</option><option value="assignment">انتداب</option><option value="task">تكليف</option><option value="absent">غياب</option><option value="overtime">عمل إضافي</option><option value="exception">حالة مخصصة</option><option value="license">رخصة</option><option value="extra">تعدية</option><option value="sick">إجازة مرضية</option><option value="mission">مهمة</option><option value="delay">تأخير</option></select></label>
+<label id="overrideWork">اسم الشفت <small>اختياري</small><input name="label" maxlength="40"></label>
+<div id="overrideHours" class="fields"><label>من الساعة<input name="from" type="time"></label><label>إلى الساعة<input name="to" type="time"></label></div>
+<label>ملاحظة <small>اختياري</small><input name="note" maxlength="150" placeholder="مثال: تبديل مع زميل"></label>
+<p id="overrideError" class="danger field-note" role="alert" hidden></p>
+<div class="actions form-actions"><button class="primary">حفظ هذا اليوم</button><button id="removeOverride" type="button" class="danger">استعادة الدورة</button></div>
+</form></dialog>
+<dialog id="officialDialog"><form id="officialForm"><div class="dialog-head"><h2>المناسبات الرسمية السعودية</h2><button type="button" class="close" aria-label="إغلاق">×</button></div>
+<div id="officialOptions"></div>
+<label>تقويم الإجازات<select name="sector"><option value="general">المناسبات العامة</option><option value="public">الخدمة المدنية</option><option value="private">القطاع الخاص</option></select></label>
+<p class="muted field-note">يعرض التقويم مواعيد منشورة وتواريخ تقديرية محسوبة. افتح أي مناسبة لمعرفة مصدرها وحالتها. تتبع إجازتك الفعلية جهة عملك.</p>
+<div class="actions form-actions"><button class="primary">حفظ العرض</button></div></form></dialog>
+<dialog id="officialDetail"><div class="dialog-head"><h2 id="officialTitle"></h2><button type="button" class="close" aria-label="إغلاق">×</button></div><p id="officialDate"></p><p id="officialNote" class="muted"></p><a id="officialLink" target="_blank" rel="noopener noreferrer">المصدر الرسمي</a></dialog>
+<dialog id="appearanceDialog"><form id="appearanceForm"><div class="dialog-head"><h2>المظهر</h2><button type="button" class="close" aria-label="إغلاق">×</button></div>
+<label>ألوان التقويم<select name="theme"><option value="glass">الزجاج السائل</option><option value="bloom">بنفسجي ليلي</option><option value="original">الزجاج السابق</option><option value="black">الأسود المطفي</option><option value="gray">الرمادي المطفي</option><option value="gold">أسود مطفي وذهبي</option><option value="teal">فيروزي داكن</option><option value="light">فاتح</option></select></label>
+<fieldset><legend>ألوان الأيام</legend><div class="color-list"><label>عمل<input type="color" name="work"></label><label>راحة<input type="color" name="rest"></label><label>إجازة<input type="color" name="leave"></label><label>عطلة رسمية<input type="color" name="holiday"></label><label>نهاية الأسبوع<input type="color" name="weekend"></label></div></fieldset><label>طريقة العرض الافتراضية<select name="view"><option value="month">شهري</option><option value="week">أسبوعي</option><option value="list">يومي</option></select></label>
+<div class="actions form-actions"><button class="primary">حفظ المظهر</button></div></form></dialog>
+<dialog id="eventDialog"><form id="eventForm"><div class="dialog-head"><h2 id="eventTitle">إضافة موعد</h2><button type="button" class="close" aria-label="إغلاق">×</button></div>
+<label>النوع<select name="type"></select></label>
+<label>اسم الموعد<input name="title" maxlength="90" required placeholder="مثال: موعد أو مناسبة"></label>
+<div class="fields"><label>تاريخ البداية <small>ميلادي</small><input type="date" name="start" required></label><label id="eventEndLabel">تاريخ النهاية <small>اختياري</small><input type="date" name="end"></label><label id="leaveDaysLabel" hidden>عدد أيام الإجازة<input name="leaveDays" type="number" min="1" step="1" inputmode="numeric" value="1" disabled></label></div>
+<label hidden id="leaveEndChoice">أو نهاية الإجازة<input type="date" id="leaveEndDate"></label><datalist id="leaveNames"><option value="إجازة اعتيادية"><option value="إجازة اضطرارية"><option value="إجازة مرضية"><option value="إجازة ميدانية"><option value="إجازة مخصصة"></datalist><p id="leavePeriod" class="leave-period" aria-live="polite" hidden></p>
+<label id="repeatLabel">التكرار<select name="repeat"><option value="none">مرة واحدة</option><option value="monthly">شهريًا في يوم البداية</option><option value="daily">يوميًا</option><option value="weekly">أسبوعيًا</option><option value="yearly">سنويًا ميلاديًا</option><option value="hijri">سنويًا هجريًا · أم القرى</option><option value="work">في أيام العمل</option><option value="rest">في أيام الراحة</option><option value="custom">كل عدد من الأيام</option><option value="pay">مع صرف الراتب</option></select></label>
+<label id="intervalLabel" hidden>عدد الأيام بين الموعدين<input type="number" name="interval" min="1" max="3650" value="2" required></label>
+<label>وقت الموعد · اختياري<input type="time" name="time"></label><label>ملاحظات <small>اختياري</small><textarea name="notes" maxlength="500" rows="2"></textarea></label>
+<div class="actions form-actions"><button class="primary" id="saveEvent">حفظ الموعد</button><button type="button" id="removeEvent" class="danger">حذف الموعد</button></div>
+</form></dialog>
+<dialog id="installDialog"><div class="dialog-head"><h2>تثبيت جدولي</h2><button type="button" class="close" aria-label="إغلاق">×</button></div><p>على الآيفون، افتح الرابط في Safari، ثم اضغط «مشاركة» واختر «إضافة إلى الشاشة الرئيسية».</p><p>على أندرويد، افتح قائمة Chrome واختر «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».</p></dialog>
+<dialog id="alarmDialog"><form id="alarmForm"><div class="dialog-head"><h2>تنبيه صوتي</h2><button type="button" class="close" aria-label="إغلاق">×</button></div>
+<p id="alarmEvent"></p><div class="fields"><label>يوم التنبيه<input name="date" type="date" required></label><label>ساعة التنبيه<input name="time" type="time" required></label></div>
+<p class="field-note muted">يعمل الصوت أثناء فتح التطبيق بعد تفعيله على هذا الجهاز.</p>
+<p id="alarmError" class="field-note danger" role="alert" hidden></p>
+<div class="actions form-actions"><button class="primary">حفظ التنبيه</button><button type="button" id="testSound">تجربة الصوت</button><button type="button" id="removeAlarm" class="danger">إزالة التنبيه</button></div>
+</form></dialog>
+<div id="toast" role="status" hidden></div>
+<script>
+"use strict";
+
+const officialOptions = {
+  salary: ["رواتب موظفي الدولة", "💳", "https://www.mof.gov.sa/documents/328541/589906/%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA%20%D8%AA%D9%86%D9%81%D9%8A%D8%B0%20%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9%20%D9%84%D9%84%D8%AF%D9%88%D9%84%D8%A9%20%D9%84%D9%84%D8%B9%D8%A7%D9%85%202026%D9%85.pdf?download=true"],
+  housing: ["الدعم السكني", "", "https://www.spa.gov.sa/2297926"],
+  citizen: ["حساب المواطن", "", "https://www.hrsd.gov.sa/sites/default/files/2022-08/%D9%85%D9%82%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AF%D8%B9%D9%85%20%D8%A7%D9%84%D9%85%D9%82%D8%AF%D9%85%20%D9%85%D9%86%20%D8%AE%D9%84%D8%A7%D9%84%20%D8%AD%D8%B3%D8%A7%D8%A8%20%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86.pdf"],
+  holiday: ["العطل والأعياد", "", "https://www.hrsd.gov.sa/en/knowledge-centre/articles/322"]
+};
+const publicHolidaySource = "https://www.hrsd.gov.sa/sites/default/files/2026-01/lay-ht-almward-albshryt-fy-alkhdmt-almdnyt--mttb-t-29rjb-1447h.pdf";
+const defaultPublicCalendar = { salary: true, housing: true, citizen: true, holiday: true, sector: "general" };
+const payroll2026 = [27, 26, 26, 27, 24, 28, 27, 27, 27, 27, 26, 27];
+const ummAlQuraParts = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura-nu-latn", {
+  timeZone: "UTC", month: "numeric", day: "numeric"
+});
+const officialCache = new Map();
+
+function weekendPayDate(key, fridayOffset = -1) {
+  const weekDay = date(key).getUTCDay();
+  if (weekDay === 5) return moveDays(key, fridayOffset);
+  if (weekDay === 6) return moveDays(key, 1);
+  return key;
+}
+
+function publicEvents(month, settings) {
+  const cacheKey = month + JSON.stringify(settings);
+  if (officialCache.has(cacheKey)) return officialCache.get(cacheKey);
+  const last = monthStart(month, 1);
+  const list = [];
+  function add(type, start, status, note, options = {}) {
+    if (!settings[type]) return;
+    const end = options.end ?? start;
+    if (end < month || start >= last) return;
+    const [label, icon, source] = officialOptions[type];
+    list.push({
+      id: "official-" + type + "-" + start + "-" + (options.title ?? label),
+      type, start, end, title: options.title ?? label, icon, status, note,
+      source: options.source ?? source, official: true
+    });
+  }
+
+  const dayOfMonth = day => month.slice(0, 8) + String(day).padStart(2, "0");
+  const salaryDay = payroll2026[Number(month.slice(5, 7)) - 1];
+  if (month.startsWith("2026-")) {
+    add("salary", dayOfMonth(salaryDay), "موعد منشور", "وفق جدول وزارة المالية لعام ٢٠٢٦. الموعد قابل للتغيير.");
+  } else {
+    add("salary", weekendPayDate(dayOfMonth(27)), "متوقع", "محسوب على أساس يوم ٢٧ مع تقديم الجمعة إلى الخميس وتأخير السبت إلى الأحد. قد تعلن الوزارة موعدًا مختلفًا.");
+  }
+  add("housing", weekendPayDate(dayOfMonth(24), 2), "متوقع", "موعد الإيداع المعتاد يوم ٢٤. تُعرض عطلة نهاية الأسبوع على أساس الإيداع يوم الأحد التالي. قد يختلف الموعد بحسب إعلان الصندوق.");
+  add("citizen", weekendPayDate(dayOfMonth(10)), "متوقع", "وفق القاعدة الدورية للبرنامج، يوم ١٠ أو الخميس السابق للجمعة أو الأحد التالي للسبت. راجع إعلان الدفعة للتأكيد.");
+
+  if (settings.holiday) {
+    const civil = settings.sector === "public";
+    const privateSector = settings.sector === "private";
+    const source = civil ? publicHolidaySource : officialOptions.holiday[2];
+    for (const [title, md] of [["يوم التأسيس", "02-22"], ["اليوم الوطني السعودي", "09-23"]]) {
+      const occurrence = month.slice(0, 4) + "-" + md;
+      add("holiday", occurrence, "تاريخ ثابت", "الموعد السنوي للمناسبة الرسمية.", { title, source });
+      const observed = weekendPayDate(occurrence);
+      if (civil && occurrence !== observed) {
+        add("holiday", observed, "محسوب", "التعويض المعتاد عن وقوع المناسبة في عطلة نهاية الأسبوع وفق لائحة الخدمة المدنية، وقد تؤثر عطلة أخرى في تطبيقه.", { title: "تعويض عطلة " + title, source });
+      }
+    }
+    for (let key = moveDays(month, -14); key < last; key = moveDays(key, 1)) {
+      const parts = ummAlQuraParts.formatToParts(date(key));
+      const hm = Number(parts.find(part => part.type === "month").value);
+      const hd = Number(parts.find(part => part.type === "day").value);
+      if (hm === 10 && hd === 1 && !civil && !privateSector) {
+        add("holiday", key, "تقديري", "المناسبة حسب تقويم أم القرى. يُعتمد إعلان العيد لتأكيد التاريخ.", { title: "عيد الفطر", source });
+      }
+      if (hm === 12 && hd === 10 && !civil && !privateSector) {
+        add("holiday", key, "تقديري", "المناسبة حسب تقويم أم القرى. يُعتمد إعلان العيد لتأكيد التاريخ.", { title: "عيد الأضحى", source });
+      }
+      const isFitr = hm === 9 && hd === (civil ? 25 : 29);
+      const isAdha = hm === 12 && hd === (civil ? 5 : 9);
+      if ((civil || privateSector) && (isFitr || isAdha)) {
+        const start = isFitr && privateSector ? moveDays(key, 1) : key;
+        let end = moveDays(start, civil ? 10 : 3);
+        if (civil && isFitr) {
+          // From 25 Ramadan through 5 Shawwal, whether Ramadan has 29 or 30 days.
+          const sixthDayMonth = ummAlQuraParts.formatToParts(date(moveDays(start, 5))).find(part => part.type === "month");
+          end = moveDays(start, Number(sixthDayMonth.value) === 9 ? 10 : 9);
+        }
+        add("holiday", start, "تقديري", "الفترة محسوبة وفق لائحة القطاع وتقويم أم القرى. يُرجع إلى إعلان الجهة لتأكيد الإجازة.", { title: isFitr ? "إجازة عيد الفطر" : "إجازة عيد الأضحى", end, source });
+      }
+    }
+  }
+  if (officialCache.size >= 36) officialCache.clear();
+  officialCache.set(cacheKey, list);
+  return list;
+}
+
+</script>
+<script>
+"use strict";
+
+function standardAssignment(key, rule) {
+  if (!rule || key < rule.start || (rule.end&&key>rule.end)) return { kind: "" };
+  if(rule.mode==="weeklyCycle"){const active=Math.floor(dayDiff(rule.start,key)/7)%(rule.onWeeks+rule.offWeeks)<rule.onWeeks;return active&&rule.days.includes(date(key).getUTCDay())?{kind:'work',label:'عمل',from:rule.from,to:rule.to}:{kind:'rest'}}
+  if(rule.mode==="manual")return {kind:""};
+  if(["fortnight","monthly"].includes(rule.mode)){
+    const on=rule.mode==="monthly"?monthNumbers(rule.monthdays).includes(date(key).getUTCDate()):dayDiff(rule.start,key)%28<14&&rule.days.includes(date(key).getUTCDay());
+    return on?{kind:"work",label:"عمل",from:rule.from,to:rule.to}:{kind:"rest"};
+  }
+  if (rule.mode === "custom") {
+    const total = rule.phases.reduce((sum, phase) => sum + phase.days, 0);
+    let position = dayDiff(rule.start, key) % total;
+    for (const phase of rule.phases) {
+      if (position < phase.days) return phase;
+      position -= phase.days;
+    }
+    return { kind: "" };
+  }
+  let working;
+  if (rule.mode === "fixed" || rule.mode === "flex") {
+    working = rule.days.includes(date(key).getUTCDay());
+  } else {
+    const position = dayDiff(rule.start, key) % (rule.work + rule.rest);
+    working = rule.first === "rest" ? position >= rule.rest : position < rule.work;
+  }
+  if (!working) return { kind: "rest" };
+  const label = rule.mode === "fixed" ? "دوام رسمي" : rule.mode === "flex" ? "دوام مرن" : rule.shiftName || "استلام";
+  return { kind: "work", label, from: rule.from, to: rule.to };
+}
+
+function workAssignment(key, events = eventsOn(key)) {
+  if (events.some(event => event.type === "leave")) {
+    return { kind: "leave", label: "إجازة", cycleKind: standardAssignment(key, state.shift).kind };
+  }
+  const manual = state.workOverrides?.[key];
+  if (manual) return { ...manual, manual: true };
+  return standardAssignment(key, state.shift);
+}
+
+const specialWorkKinds = {
+  training:{label:'تدريب',short:'تدريب',timed:true},remote:{label:'عمل عن بُعد',short:'عن بُعد',timed:true},assignment:{label:'انتداب',short:'انتداب',timed:true},task:{label:'تكليف',short:'تكليف',timed:true},absent:{label:'غياب',short:'غياب'},overtime:{label:'عمل إضافي',short:'إضافي',timed:true},exception:{label:'حالة مخصصة',short:'مخصصة',timed:true},
+  license: { label: "مرخّص", short: "رخصة" },
+  extra: { label: "تعدية", short: "تعدية", timed: true },
+  sick: { label: "إجازة مرضية", short: "مرضية" },
+  mission: { label: "مهمة", short: "مهمة", timed: true },
+  delay: { label: "تأخير", short: "تأخير", timed: true }
+};
+function isDuty(assignment) {
+  return assignment.kind === "work" || (assignment.kind === "special" &&
+    Boolean(specialWorkKinds[assignment.special]?.timed && assignment.from && assignment.to));
+}
+function assignmentTitle(assignment) {
+  if (assignment.kind === "special") return assignment.label||specialWorkKinds[assignment.special]?.label || "حالة خاصة";
+  return assignment.kind === "rest" ? "راحة" : assignment.label || (assignment.kind === "work" ? "عمل" : "غير مجدول");
+}
+
+function localClock(now) {
+  return [now.getHours(), now.getMinutes()].map(part => String(part).padStart(2, "0")).join(":");
+}
+function nextAssignment(now = new Date()) {
+  const clock = localClock(now);
+  const first = state.shift?.start > today ? state.shift.start : today;
+  const span = state.shift?.mode==="weeklyCycle"?7*(state.shift.onWeeks+state.shift.offWeeks):state.shift?.mode==="monthly"?62:state.shift?.mode==="fortnight"?28:state.shift?.phases?.reduce((sum, phase) => sum + phase.days, 0)
+    ?? (state.shift?.mode === "fixed" || state.shift?.mode === "flex"
+      ? 7 : (state.shift?.work ?? 0) + (state.shift?.rest ?? 0));
+  const overrides = Object.keys(state.workOverrides ?? {}).filter(key => key >= today).sort();
+  const manual = overrides.find(key => {
+    const assignment = workAssignment(key);
+    return isDuty(assignment) && (key !== today || assignment.from > clock);
+  });
+  // Search past any known leave or overridden day, then allow a complete cycle.
+  const exceptions = [
+    ...state.events.filter(event => event.type === "leave" && event.end >= first),
+    ...overrides.map(key => ({ end: key }))
+  ];
+  const lastException = exceptions.reduce((last, entry) => entry.end > last ? entry.end : last, first);
+  const limit = Math.min(dayDiff(first, lastException) + span + 1, 3660 + span);
+  for (let offset = 0; span && offset < limit; offset++) {
+    const key = moveDays(first, offset);
+    if (manual && manual < key) break;
+    const assignment = workAssignment(key);
+    if (assignment.kind === "leave") {
+      const ends = eventsOn(key).filter(event => event.type === "leave").map(event => event.end).sort();
+      if (ends.length) offset = Math.max(offset, dayDiff(first, ends.at(-1)));
+    } else if (isDuty(assignment) && (key !== today || assignment.from > clock)) {
+      return { key, assignment };
+    }
+  }
+  return manual ? { key: manual, assignment: workAssignment(manual) } : null;
+}
+
+function workWeekStart(key) {
+  return moveDays(key, -date(key).getUTCDay());
+}
+
+function leaveCycleLabel(assignment) {
+  return assignment.cycleKind === "work" ? "استلام" : assignment.cycleKind === "rest" ? "راحة" : "";
+}
+function leaveCycleTotalsText(work, rest) {
+  const counts = [];
+  if (work) counts.push(num.format(work) + " استلام");
+  if (rest) counts.push(num.format(rest) + " راحة");
+  return counts.length ? "داخل الإجازة: " + counts.join(" · ") : "";
+}
+
+function workText(assignment) {
+  const info = node("span", "", "work-text");
+  info.append(node("strong", assignmentTitle(assignment)));
+  const cycleLabel = leaveCycleLabel(assignment);
+  if (cycleLabel) info.append(node("small", "في الدورة: " + cycleLabel, "leave-cycle-label"));
+  if (isDuty(assignment) && assignment.from && assignment.to) {
+    const hours = node("span", workHours(assignment, true), "work-time");
+    hours.dir = "ltr";
+    info.append(hours);
+    if (assignment.to < assignment.from) info.append(node("small", "ينتهي اليوم التالي"));
+  }
+  return info;
+}
+
+function renderWork() {
+  const work = state.shift;
+  $("workHeading").textContent = work?.name || "جدول العمل";
+  $("configure").textContent = "إعداد العمل";
+  $("workCycle").textContent = !work
+    ? "أضف دورة شفتات أو حدد أيام الدوام."
+    : work.mode==="weeklyCycle"?num.format(work.onWeeks)+" أسابيع عمل / "+num.format(work.offWeeks)+" راحة":work.mode==="manual"?"دوام مرن بالتاريخ":work.mode==="monthly"?"أيام الدوام: "+work.monthdays:work.mode==="fortnight"?"أسبوعان دوام / أسبوعان راحة · "+work.days.map(d=>weekLabels[d]).join("، "): work.mode === "custom"
+      ? "دورة من " + num.format(work.phases.reduce((sum, phase) => sum + phase.days, 0)) + " يومًا"
+      : work.mode === "fixed" || work.mode === "flex"
+        ? work.days.map(day => weekLabels[day]).join("، ")
+        : num.format(work.work) + " عمل / " + num.format(work.rest) + " راحة";
+
+
+  window.JDMonth?.renderWork();
+}
+
+function workDayDetails() {
+  const detail = node("div", "", "work-day-panel");
+  const assignment = workAssignment(selected);
+  const heading = node("div", "", "work-detail-label");
+  heading.append(node("strong", gregorian.format(date(selected))), node("small", hijri.format(date(selected))), workText(assignment));
+  if (assignment.note) heading.append(node("p", assignment.note, "muted"));
+  for (const event of officialOn(selected).filter(item => item.type === "holiday")) {
+    heading.append(eventButton(event));
+  }
+  const edit = node("button", assignment.kind === "work" ? "تعديل الاستلام" : "تعديل هذا اليوم");
+  edit.onclick = openOverride;
+  const leave = node("button", "إضافة إجازة");
+  leave.onclick = () => openEvent(null, "leave");
+  const actions = node("div", "", "actions work-detail-actions");
+  if (assignment.kind !== "leave") actions.append(edit, leave);
+  if (assignment.kind === "leave") {
+    for (const event of eventsOn(selected).filter(item => item.type === "leave")) {
+      heading.append(eventButton(event));
+    }
+  }
+  detail.replaceChildren(heading);
+  if (actions.children.length) detail.append(actions);
+  return detail;
+}
+
+const mixedPreset = () => [
+  { kind: "work", days: 2, label: "شفت صباحي", from: "07:00", to: "15:00" },
+  { kind: "work", days: 2, label: "شفت ليلي", from: "22:00", to: "06:00" },
+  { kind: "rest", days: 2, label: "", from: "", to: "" }
+];
+const blankPhase = () => ({ kind: "work", days: 1, label: "", from: "", to: "" });
+let phaseControls = [];
+function renderPhases(phases) {
+  phaseControls = phases.map((phase, index) => {
+    const block = node("div", "", "phase-row");
+    const top = node("div", "", "dialog-head");
+    const remove = node("button", "إزالة", "quiet");
+    remove.type = "button";
+    remove.setAttribute("aria-label", "إزالة المرحلة " + num.format(index + 1));
+    remove.disabled = phases.length === 1;
+    remove.onclick = () => renderPhases(readPhases().filter((_, position) => position !== index));
+    top.append(node("strong", "المرحلة " + num.format(index + 1)), remove);
+    const fields = {};
+    function input(parent, name, title, type) {
+      const label = node("label", title);
+      const field = node(type === "select" ? "select" : "input");
+      if (type !== "select") field.type = type;
+      fields[name] = field;
+      label.append(field);
+      parent.append(label);
+      return field;
+    }
+    const basic = node("div", "", "fields");
+    const kind = input(basic, "kind", "الحالة", "select");
+    for (const [value, label] of [["work", "عمل"], ["rest", "راحة"]]) {
+      const option = node("option", label);
+      option.value = value;
+      kind.append(option);
+    }
+    const days = input(basic, "days", "عدد الأيام", "number");
+    days.min = 1;
+    days.max = 365;
+    days.required = true;
+    const workFields = node("div");
+    input(workFields, "label", "اسم الشفت", "text").maxLength = 40;
+    const timeFields = node("div", "", "fields");
+    input(timeFields, "from", "من الساعة", "time");
+    input(timeFields, "to", "إلى الساعة", "time");
+    workFields.append(timeFields);
+    for (const [key, field] of Object.entries(fields)) field.value = phase[key];
+    kind.onchange = () => { workFields.hidden = kind.value === "rest"; };
+    kind.onchange();
+    block.append(top, basic, workFields);
+    return { block, fields };
+  });
+  $("cyclePhases").replaceChildren(...phaseControls.map(phase => phase.block));
+  $("addPhase").disabled = phases.length >= 20;
+  enablePhases(shiftField("mode").value === "custom");
+}
+function enablePhases(enabled) {
+  for (const { fields } of phaseControls) {
+    for (const field of Object.values(fields)) field.disabled = !enabled;
+  }
+}
+function readPhases() {
+  return phaseControls.map(({ fields }) => {
+    const { kind, days, label, from, to } = fields;
+    return { kind: kind.value, days: Number(days.value), label: label.value.trim(), from: from.value, to: to.value };
+  });
+}
+function invalidHours(from, to) {
+  return Boolean(from) !== Boolean(to) || Boolean(from && from === to);
+}
+function validatePhases(phases) {
+  if (!phases.some(phase => phase.kind === "work")) return "أضف مرحلة عمل واحدة على الأقل.";
+  for (const phase of phases) {
+    if (!Number.isInteger(phase.days) || phase.days < 1 || phase.days > 365) return "أدخل عدد أيام صحيحًا لكل مرحلة.";
+    if (phase.kind === "work" && invalidHours(phase.from, phase.to)) return "أدخل وقتين مختلفين لكل شفت أو اتركهما فارغين.";
+  }
+  return "";
+}
+
+let overrideKey;
+function openOverride() {
+  overrideKey = selected;
+  const existing = state.workOverrides?.[overrideKey];
+  const base = existing ?? standardAssignment(overrideKey, state.shift);
+  $("overrideDate").textContent = gregorian.format(date(overrideKey));
+  const values = {
+    kind: base.kind || "work",
+    special: base.special ?? "license",
+    label: base.label ?? "",
+    from: base.from ?? "",
+    to: base.to ?? "",
+    note: base.note ?? ""
+  };
+  for (const [name, value] of Object.entries(values)) {
+    $("overrideForm").elements.namedItem(name).value = value;
+  }
+  $("overrideForm").elements.namedItem("kind").onchange();
+  $("removeOverride").hidden = !existing;
+  $("overrideError").hidden = true;
+  $("overrideDialog").showModal();
+}
+
+let primarySpace = "calendar";
+function showSpace(space) {
+  primarySpace = space;
+  $("workTab").setAttribute("aria-pressed", space === "work");
+  $("calendarTab").setAttribute("aria-pressed", space === "calendar");
+  $("workSpace").hidden = space !== "work";
+  $("calendarSpace").hidden = space !== "calendar";
+  render();
+}
+function initWork() {
+  $("workTab").onclick = () => showSpace("work");
+  $("calendarTab").onclick = () => showSpace("calendar");
+  $("workPrev").onclick = () => selectDay(monthStart(month,-1));
+  $("workNext").onclick = () => selectDay(monthStart(month,1));
+  $("workNow").onclick = () => selectDay(todayKey());
+  $("wmPick").onchange=e=>{if(e.target.value)selectDay(e.target.value+"-01")};
+  $("addPhase").onclick = () => renderPhases([...readPhases(), blankPhase()]);
+  const form = $("overrideForm");
+  const kindInput = form.elements.namedItem("kind");
+  const specialInput = form.elements.namedItem("special");
+  kindInput.onchange = specialInput.onchange = () => {
+    const special = kindInput.value === "special";
+    $("overrideSpecial").hidden = !special;
+    $("overrideWork").hidden = kindInput.value !== "work" && !(special && specialInput.value==="exception");
+    $("overrideHours").hidden = !(kindInput.value === "work" || (special && specialWorkKinds[specialInput.value]?.timed));
+  };
+  form.onsubmit = event => {
+    event.preventDefault();
+    const { kind, special, from, to, label, note } = Object.fromEntries(new FormData(form));
+    const timed = kind === "work" || (kind === "special" && specialWorkKinds[special]?.timed);
+    if (timed && invalidHours(from, to)) {
+      $("overrideError").textContent = "أدخل وقتين مختلفين أو اتركهما فارغين.";
+      $("overrideError").hidden = false;
+      return;
+    }
+    const day = { kind, note: note.trim() };
+    if (kind === "special") {day.special = special;if(special==="exception")day.label=label.trim()}
+    if (kind === "work") day.label = label.trim() || "استلام";
+    if (timed && from && to) Object.assign(day, { from, to });
+    if (save({ ...state, workOverrides: { ...state.workOverrides, [overrideKey]: day } })) {
+      $("overrideDialog").close();
+      toast("تم تعديل هذا اليوم.");
+    }
+  };
+  $("removeOverride").onclick = () => {
+    const workOverrides = { ...state.workOverrides };
+    delete workOverrides[overrideKey];
+    if (save({ ...state, workOverrides })) {
+      $("overrideDialog").close();
+      toast("تمت استعادة جدول الدورة لهذا اليوم.");
+    }
+  };
+}
+
+</script>
+<script>
+function monthNumbers(value){const tokens=String(value||'').trim().replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).split(/[،,\s]+/).map(Number);return tokens.length&&tokens.every(n=>Number.isInteger(n)&&n>=1&&n<=31)?[...new Set(tokens)]:[]}
+function showDaySheetOnly(key){if(window.JDMonth)return window.JDMonth.sheet(key);$('sheetInfo').replaceChildren(extraDayCard(key));$('daySheet').showModal()}
+
+</script>
+<script>
+"use strict";
+
+const $ = id => document.getElementById(id);
+const locale = "ar-SA";
+const utc = { timeZone: "UTC" };
+const dayMs = 86400000;
+const num = new Intl.NumberFormat(locale, { useGrouping: false });
+const hijri = new Intl.DateTimeFormat(locale + "-u-ca-islamic-umalqura", { ...utc, dateStyle: "long" });
+const hijriShort = new Intl.DateTimeFormat(locale + "-u-ca-islamic-umalqura", { ...utc, day: "numeric", month: "short" });
+const hijriMonth = new Intl.DateTimeFormat(locale + "-u-ca-islamic-umalqura", { ...utc, month: "long", year: "numeric" });
+const gregorian = new Intl.DateTimeFormat("ar-u-ca-gregory-nu-arab", { ...utc, dateStyle: "full" });
+const monthFormat = new Intl.DateTimeFormat("ar-u-ca-gregory-nu-arab", { ...utc, month: "long", year: "numeric" });
+const localISO = new Intl.DateTimeFormat("en-CA", { year: "numeric", month: "2-digit", day: "2-digit" });
+const date = key => new Date(key + "T00:00:00Z");
+const keyOf = value => value.toISOString().slice(0, 10);
+function todayKey() {
+  const parts = Object.fromEntries(localISO.formatToParts(new Date()).map(part => [part.type, part.value]));
+  return [parts.year, parts.month, parts.day].join("-");
+}
+function moveDays(key, days) {
+  return keyOf(new Date(+date(key) + days * dayMs));
+}
+function monthStart(key, offset = 0) {
+  const value = date(key);
+  value.setUTCDate(1);
+  value.setUTCMonth(value.getUTCMonth() + offset);
+  return keyOf(value);
+}
+function dayDiff(from, to) {
+  return (+date(to) - +date(from)) / dayMs;
+}
+
+const kinds = {
+  personal: ["موعد خاص", ""], occasion: ["مناسبة", ""], judicial: ["قضائي", ""],
+  leave: ["إجازة", ""], salary: ["الراتب", ""], housing: ["الدعم السكني", ""],
+  citizen: ["حساب المواطن", ""], reminder: ["تذكير", ""]
+};
+const stateKey = "jadwali.calendar.v1";
+let state = { shift: null, events: [] };
+try {
+  const saved = JSON.parse(localStorage.getItem(stateKey));
+  if (saved && Array.isArray(saved.events)) state = saved;
+} catch {}
+function migrateGlass(old, prior){
+  if(!prior||old.glassMigrated)return old;
+  const next={...old,glassMigrated:true,events:[...old.events],workOverrides:{...old.workOverrides},appearance:{...old.appearance},feeds:[...(old.feeds||[])]};
+  const ids=new Set(next.events.map(e=>e.id));
+  function add(e){if(!ids.has(e.id)){ids.add(e.id);next.events.push(e)}}
+  for(const [i,e] of (prior.events||[]).entries())if(e.date&&e.name)add({id:'glass-event-'+(e.id||i),type:({'قضائي':'judicial','تذكير':'reminder','شخصي':'personal'}[e.type]||'occasion'),title:e.name,start:e.date,end:e.end||e.date,notes:e.type||'',repeat:'none'});
+  for(const [i,l] of (prior.leaves||[]).entries())if(l.start&&l.end)add({id:'glass-leave-'+i,type:'leave',title:l.name||l.title||'إجازة',start:l.start,end:l.end,repeat:'none',notes:''});
+  for(const [i,f] of (prior.feeds||[]).entries()){const id='glass-feed-'+i;next.feeds.push({id,name:f.name,url:f.url});for(const [n,e] of f.events.entries())add({id:id+'-'+n,feedId:id,type:'occasion',title:e.name,start:e.date,end:e.end||e.date,notes:f.name,repeat:'none'})}
+  const w=prior.work;
+  if(!next.shift&&w?.start){const modes={cycle:'shift',official:'fixed',weekly:'flex',fortnight:'fortnight',monthly:'monthly',flex:'manual'};next.shift={mode:w.mode==='weekly'&&w.onWeeks?'weeklyCycle':w.mode==='custom'?'flex':w.mode==='flexible'?'manual':modes[w.mode]||'shift',name:w.workName||w.name||'',start:w.start,first:'work',work:+w.on||2,rest:+w.off||2,days:w.days||w.weekdays||[0,1,2,3,4],from:w.from||w.time||'',to:w.to||'',onWeeks:+w.onWeeks,offWeeks:+w.offWeeks,monthdays:(w.monthDays||w.monthdays||[]).join(',')}}
+  const special={'مرخّص':'license','تعدية':'extra','مهمة':'mission','إجازة مرضية':'sick','تأخير':'delay'};
+  for(const [key,v] of Object.entries(prior.overrides||{}))if(!next.workOverrides[key]){const spec=({handoff:'extra',permit:'license',extra:'overtime'})[v.state]||v.state||special[v.status];next.workOverrides[key]={kind:spec==='rest'||v.status==='راحة'?'rest':spec&&spec!=='work'?'special':'work',special:spec,label:v.name||v.status,from:v.from||v.time||'',to:v.to||'',note:v.note||''}}
+  for(const [k,v] of Object.entries(prior.colors||{}))if(!next.appearance[k]&&/^#[a-f0-9]{6}$/i.test(v))next.appearance[k]=v;
+  return next;
+}
+function readGlass(){try{return JSON.parse(localStorage.getItem('jadwali-public-calendar-v1'))}catch{return null}}
+function accountEvents(key){
+ let data;try{data=JSON.parse(localStorage.getItem('jadwali-public-finance-v1'))}catch{return []}if(!data)return [];
+ const results=[];
+ for(const [day,title,enabled] of [[data.salaryDay,'راتبي',data.basic>0],[data.supportDay,'الدعم المسجّل',data.support>0]]){
+  if(!enabled||!(Number(day)>=1&&Number(day)<=31))continue;
+  for(let offset=-1;offset<=1;offset++){const base=monthStart(key,offset);const n=Math.min(Number(day),Number(moveDays(monthStart(base,1),-1).slice(-2)));const due=weekendPayDate(base.slice(0,8)+String(n).padStart(2,'0'));if(due===key)results.push({id:'finance-'+title+'-'+base,type:'personal',title,start:due,end:due,repeat:'none',finance:true,notes:'حسب إعدادات الراتب'})}
+ }
+ return results;
+}
+
+state=migrateGlass(state,readGlass());
+try {
+ const saved=JSON.parse(localStorage.getItem('jadwali-day-colors-v1')||'{}'), theme=localStorage.getItem('jadwali-glass-appearance-v1');
+ state.appearance={...saved,...state.appearance};
+ if(!state.appearance.theme&&['black','gray','gold','glass'].includes(theme))state.appearance.theme=theme;
+ if(!state.publicCalendar&&localStorage.getItem('jadwali-sa-public-enabled-v1')==='false')state.publicCalendar={holiday:false};
+} catch{}
+let today = todayKey();
+let selected = today;
+let month = monthStart(today);
+let view = state.appearance?.view ?? "month";
+const weekLabels = ["الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة", "السبت"];
+function publicSettings() {
+  return { ...defaultPublicCalendar, ...state.publicCalendar };
+}
+function officialOn(key) {
+  return publicEvents(monthStart(key), publicSettings()).filter(event => event.start <= key && key <= event.end);
+}
+let editing = null;
+let toastTimer;
+function toast(message) {
+  $("toast").textContent = message;
+  $("toast").hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { $("toast").hidden = true; }, 3200);
+}
+function save(next) {
+  try { localStorage.setItem(stateKey, JSON.stringify(next)); } catch {
+    toast("تعذّر حفظ التغييرات على هذا الجهاز.");
+    return false;
+  }
+  state = next;
+  render();
+  return true;
+}
+function monthlyDate(event, base) {
+  const last = moveDays(monthStart(base, 1), -1);
+  const day = Math.min(Number(event.start.slice(-2)), Number(last.slice(-2)));
+  return base.slice(0, 8) + String(day).padStart(2, "0");
+}
+const lunarKeys=new Map(),lunarKeyFormat=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{month:'2-digit',day:'2-digit',timeZone:'UTC'});
+function lunarKey(k){
+ if(!lunarKeys.has(k))lunarKeys.set(k,lunarKeyFormat.format(date(k)));
+ return lunarKeys.get(k)
+}
+function happens(e,k){
+ if(k<e.start)return false;
+ switch(e.repeat){
+ case 'daily':return true;
+ case 'weekly':return dayDiff(e.start,k)%7===0;
+ case 'custom':return dayDiff(e.start,k)%Math.max(1,Number(e.interval)||1)===0;
+ case 'monthly':return k===monthlyDate(e,monthStart(k));
+ case 'yearly':return k.slice(5,7)===e.start.slice(5,7)&&k===monthlyDate(e,monthStart(k));
+ case 'hijri':return lunarKey(k)===lunarKey(e.start);
+ case 'work':case 'rest':{
+ const rule=workAssignment(k,state.events.filter(v=>v.type==='leave'&&v.start<=k&&v.end>=k));
+ return e.repeat==='work'?isDuty(rule):rule.kind==='rest'
+ }
+ case 'pay':try{return !!$('fin').contentWindow.fetched?.(k.slice(0,7)).some(v=>v.kind==='راتب'&&v.date===k)}catch{return false}
+ default:return k<=(e.end||e.start)
+ }
+}
+function eventsOn(key){return state.events.filter(event=>happens(event,key))}
+function nextOccurrence(event,after=today){
+ const k=event.start>after?event.start:after;
+ if(!event.repeat||event.repeat==='none')return k<=(event.end||event.start)?k:null;
+ if(event.repeat==='custom'||event.repeat==='weekly'){
+ const n=event.repeat==='weekly'?7:Math.max(1,Number(event.interval)||1);
+ return moveDays(k,(n-dayDiff(event.start,k)%n)%n)
+ }
+ if(event.repeat==='monthly'){const d=monthlyDate(event,monthStart(k));return d>=k?d:monthlyDate(event,monthStart(k,1))}
+ if(event.repeat==='yearly'){const md=event.start.slice(5,7)+'-01',y=+k.slice(0,4),d=monthlyDate(event,y+'-'+md);return d>=k?d:monthlyDate(event,(y+1)+'-'+md)}
+ if(event.repeat==='hijri'){
+ for(let d=k,i=0;i<12;i++){
+ const gap=Math.max(0,Math.floor(dayDiff(event.start,d)/354.367)-1);
+ const start=moveDays(event.start,Math.round((gap+1+i)*354.367)-6);
+ if(i===0&&k===event.start)return k;
+ for(let j=0;j<14;j++){const x=moveDays(start,j);if(x>=k&&happens(event,x))return x}
+ }return null
+ }
+ if(!['daily','pay','work','rest'].includes(event.repeat))return happens(event,k)?k:null;
+ for(let i=0;i<=366;i++){const x=moveDays(k,i);if(happens(event,x))return x}
+ return null
+}
+function workHours(rule, compact = false) {
+  if (!rule.from || !rule.to) return rule.from||rule.to||"";
+  const arabicTime = time => time.replace(/[0-9]/g, digit => num.format(Number(digit)));
+  return arabicTime(rule.from) + " – " + arabicTime(rule.to) + (!compact && rule.to < rule.from ? " (اليوم التالي)" : "");
+}
+function node(tag, text, className) {
+  const element = document.createElement(tag);
+  if (text) element.textContent = text;
+  if (className) element.className = className;
+  return element;
+}
+function labelsFor(key) {
+  const events = [...eventsOn(key),...accountEvents(key)];
+  const official = officialOn(key);
+  const assignment = workAssignment(key, events);
+  const leave = assignment.kind === "leave";
+  const shift = leave ? "" : assignment.kind;
+  return {
+    leave, shift, events, official, assignment,
+    summary: [leave ? "إجازة" : shift ? assignmentTitle(assignment) : "", leaveCycleLabel(assignment) ? "في الدورة: " + leaveCycleLabel(assignment) : "",
+      events.some(event => event.type !== "leave") ? "موعد" : "", ...official.map(event => event.title)].filter(Boolean).join(" · ")
+  };
+}
+function selectDay(key, focusDetails = false) {
+  selected = key;
+  month = monthStart(key);
+  render();
+  if (focusDetails && primarySpace==='calendar' && $('focusDate')) {
+    window.scrollTo(0,0);return;
+  }
+  if (focusDetails) { showDaySheetOnly(key); return; }
+
+}
+function renderCalendar() {
+  $("weekView").setAttribute("aria-pressed",view==="week");
+  if(view==="week" && window.JDMonth){ window.JDMonth.renderWeek();return; }
+  const end = monthStart(month, 1);
+  $("month").textContent = monthFormat.format(date(month));
+  const fromHijri = hijriMonth.format(date(month));
+  const toHijri = hijriMonth.format(date(moveDays(end, -1)));
+  $("hijriMonth").textContent = fromHijri === toHijri ? fromHijri : fromHijri + " – " + toHijri;
+  for (const [id, mode] of [["monthView", "month"], ["listView", "list"]]) {
+    $(id).setAttribute("aria-pressed", view === mode);
+  }
+
+  const totals = { work: 0, rest: 0, leave: 0, special: 0, official: 0 };
+  const leaveCycle = { work: 0, rest: 0 };
+  const board = node("div", "", "schedule-board " + (view === "month" ? "schedule-month" : "schedule-list"));
+  let week;
+  for (let key = month; key < end; key = moveDays(key, 1)) {
+    const day = date(key);
+    const dayIndex = day.getUTCDay(), col=(dayIndex-(state.preferences?.weekStart||0)+7)%7;
+    if (key === month || col === 0) {
+      const lastDay = moveDays(key, Math.min(6 - col, dayDiff(key, end) - 1));
+      const label = [key, ...(lastDay === key ? [] : [lastDay])].map(weekDate).join(" – ");
+      const section = node("section", "", "schedule-week");
+      section.append(node("h3", label, "schedule-week-title"));
+      week = node("div", "", "schedule-days");
+      if (view === "month") {
+        for(let i=0;i<col;i++){const k=moveDays(key,i-col),b=node('button','','schedule-day adjacent'+(i===col-1?' month-edge':''));b.append(node('strong',num.format(date(k).getUTCDate()),'schedule-number'),node('small',hijriShort.format(date(k)),'schedule-hijri'));b.setAttribute('aria-label',gregorian.format(date(k)));b.onclick=()=>selectDay(k,true);week.append(b)}
+      }
+      section.append(week);
+      board.append(section);
+    }
+
+    const { leave, shift, events, official, assignment, summary } = labelsFor(key);
+    const status = leave ? "leave" : shift;
+    if (status) totals[status]++;
+    if (leaveCycleLabel(assignment)) leaveCycle[assignment.cycleKind]++;
+    if (official.length) totals.official++;
+    const item = node("button", "", "schedule-day");
+    item.dataset.key=key;item.dataset.status = status || "none";if(state.shift?.[status+'Color'])item.style.setProperty('--jd-'+status,state.shift[status+'Color']);for(const q of state.otherSchedules||[]){if(q.visible!==false&&standardAssignment(key,q.shift).kind==='work')item.append(node('small',q.shift.name||'جدول إضافي','other-duty'))} item.dataset.weekend=dayIndex>=5; item.dataset.holiday=official.some(e=>e.type==="holiday");
+    item.setAttribute("aria-pressed", key === selected);
+    if (key === today) item.setAttribute("aria-current", "date");
+    const hours = isDuty(assignment) ? workHours(assignment) : "";
+    item.setAttribute("aria-label", [gregorian.format(day), hijri.format(day), summary, hours].filter(Boolean).join("، "));
+
+    const dates = node("span", "", "schedule-dates");
+    const civilDate = node("span", "", "schedule-civil");
+    civilDate.append(node("strong", num.format(day.getUTCDate()), "schedule-number"),
+      node("span", weekLabels[dayIndex], "schedule-weekday"));
+    dates.append(civilDate, node("span", hijriShort.format(day), "schedule-hijri"));
+    item.append(dates);
+
+    const chips = node("span", "", "schedule-chips");
+    if (status) {
+      const title = leave ? "إجازة" : assignmentTitle(assignment);
+      const chip = node("span", "", "schedule-chip chip-" + status);
+      chip.append(node("span", title, "schedule-chip-title"));
+      if (leaveCycleLabel(assignment)) chip.append(node("small", "في الدورة: " + leaveCycleLabel(assignment), "leave-cycle-label"));
+      if (hours) {
+        const time = node("span", workHours(assignment, true), "schedule-hours");
+        time.dir = "ltr";
+        chip.append(time);
+        if (assignment.to && assignment.to < assignment.from) chip.append(node("span", "ينتهي غدًا", "overnight-label"));
+      }
+      chips.append(chip);
+    }
+    const personal = events.filter(event => event.type !== "leave");
+    if (personal.length) chips.append(node("span", personal.length === 1 ? personal[0].title : num.format(personal.length) + " مواعيد", "schedule-chip chip-event"));
+    for (const event of official) {
+      chips.append(node("span", event.title, "schedule-chip " + (event.type === "holiday" ? "chip-holiday" : "chip-official")));
+    }
+    if (chips.children.length) item.append(chips);
+
+    const entryKey = key;
+    item.addEventListener("click", () => selectDay(entryKey, true));
+    week.append(item);
+  }
+
+  if(view==="month"){
+    const shortMonth=board.children.length===4;
+    const tail=shortMonth?7:(7-date(end).getUTCDay()+(state.preferences?.weekStart||0))%7;
+    if(shortMonth){const section=node("section","","schedule-week");week=node("div","","schedule-days");section.append(week);board.append(section)}
+    for(let i=0;i<tail;i++){const k=moveDays(end,i),b=node("button","","schedule-day adjacent"+(i===0?" month-edge":""));b.dataset.status="none";b.setAttribute("aria-label",gregorian.format(date(k)));b.append(node("strong",num.format(date(k).getUTCDate()),"schedule-number"),node("small",hijriShort.format(date(k)),"schedule-hijri"));b.onclick=()=>selectDay(k,true);week.append(b)}
+  }
+  $("calendar").replaceChildren(board);
+  const stats = $("monthStats");
+  stats.replaceChildren();
+  for (const [kind, label] of [["work", "أيام استلام"], ["rest", "أيام راحة"], ["leave", "أيام إجازة"], ...(totals.special ? [["special", "حالات خاصة"]] : []), ["official", "أيام بمناسبات رسمية"]]) {
+    const stat = node("div", "", "month-stat stat-" + kind);
+    stat.append(node("strong", num.format(totals[kind])), node("span", label));
+    stat.dataset.count = totals[kind];
+    if (kind === "leave" && totals.leave) {
+      const breakdown = leaveCycleTotalsText(leaveCycle.work, leaveCycle.rest);
+      if (breakdown) stat.append(node("small", breakdown, "leave-cycle-label"));
+    }
+    stats.append(stat);
+  }
+}
+
+function eventButton(event) {
+  if(event.finance){const b=node("button",event.title);b.onclick=()=>displaySpace("finance");return b;}
+  if (event.official) {
+    const button = node("button", event.icon + " " + event.title);
+    button.className = "official-event" + (event.type === "holiday" ? " holiday-event" : "");
+    button.addEventListener("click", () => {
+      $("officialTitle").textContent = event.title;
+      $("officialDate").textContent = gregorian.format(date(event.start)) +
+        (event.start === event.end ? "" : " – " + gregorian.format(date(event.end)));
+      $("officialNote").textContent = event.status + " · " + event.note;
+      $("officialLink").href = event.source;
+      $("officialDetail").showModal();
+    });
+    return button;
+  }
+  const [label, symbol] = kinds[event.type];
+  const button = node("button", symbol + " " + event.title);
+  button.setAttribute("aria-label", "تعديل " + label + " " + event.title);
+  button.addEventListener("click", () => openEvent(event));
+  return button;
+}
+function countdown(key) {
+  const remaining = dayDiff(today, key);
+  if (remaining < 0) return "مضى";
+  if (remaining === 0) return "اليوم";
+  if (remaining === 1) return "غدًا";
+  if (remaining === 2) return "متبقٍ يومان";
+  return "متبقٍ " + num.format(remaining) + (remaining <= 10 ? " أيام" : " يومًا");
+}
+function eventTiming(event, key) {
+  const footer = node("div", "", "event-timing");
+  const active = event.repeat !== "monthly" && event.start < today && event.end >= today;
+  footer.append(node("span", active ? "جارٍ · " + (event.end === today ? "ينتهي اليوم" : "حتى " + weekDate(event.end)) : (event.time||""), "event-time"));
+  if (key >= today) {
+    const button = node("button", "تنبيه", "alarm-button");
+    button.dataset.alarmId = event.id + "@" + key;
+    button.setAttribute("aria-label", "تنبيه صوتي لموعد " + event.title);
+    button.addEventListener("click", () => openAlarm(event, key));
+    footer.append(button);
+  }
+  return footer;
+}
+const weekDateFormat = new Intl.DateTimeFormat("ar-u-ca-gregory-nu-arab", { ...utc, day: "numeric", month: "short" });
+function weekDate(key) {
+  return weekDateFormat.format(date(key));
+}
+function renderDetails() {
+  $("chosen").textContent = gregorian.format(date(selected));
+  $("chosenHijri").textContent = hijri.format(date(selected));
+  const { leave, shift, events, official, assignment } = labelsFor(selected);
+  const details = $("dayDetails");
+  details.replaceChildren();
+  if (shift && !leave) {
+    const entry = node("div", "", "entry");
+    entry.append(node("p", assignmentTitle(assignment), shift));
+    if (isDuty(assignment)) {
+      if (state.shift?.name) entry.append(node("p", state.shift.name));
+      const hours = workHours(assignment);
+      if (hours) {
+        const time = node("p", hours, "muted");
+        time.dir = "auto";
+        entry.append(time);
+      }
+    }
+    if (assignment.note) entry.append(node("p", assignment.note, "muted"));
+    details.append(entry);
+  }
+  for (const event of official) {
+    const entry = node("div", "", "entry");
+    entry.append(eventButton(event), node("p", event.status, "muted"), eventTiming(event, event.repeat && event.repeat !== "none" ? selected : (nextOccurrence(event) ?? event.start)));
+    details.append(entry);
+  }
+  if (leaveCycleLabel(assignment)) details.append(node("p", "في الدورة: " + leaveCycleLabel(assignment), "entry leave-cycle-label"));
+  for (const event of events) {
+    const entry = node("div", "", "entry");
+    entry.append(eventButton(event), node("p", kinds[event.type][0], "muted"));
+    if(event.time)entry.append(node("p",event.time));if (event.notes) entry.append(node("p", event.notes));
+    entry.append(eventTiming(event, event.repeat && event.repeat !== "none" ? selected : (nextOccurrence(event) ?? event.start)));
+    details.append(entry);
+  }
+  if (!details.children.length) details.append(node("p", "لا يوجد عمل أو مواعيد لهذا اليوم.", "empty"));
+}
+function renderUpcoming(){
+  const upcoming = $("upcoming");
+  upcoming.replaceChildren();
+  const officialUpcoming = new Map();
+  for (let offset = 0; offset < 3; offset++) {
+    for (const event of publicEvents(monthStart(today, offset), publicSettings())) {
+      if (event.end >= today) officialUpcoming.set(event.id, event);
+    }
+  }
+  const financialUpcoming=Array.from({length:35},(_,n)=>accountEvents(moveDays(today,n))).flat();
+  const items = [...state.events.filter(e=>!(state.hiddenFeeds||[]).includes(e.feedId)),...financialUpcoming, ...officialUpcoming.values()].map(event => ({ event, key: nextOccurrence(event) }))
+    .filter(item => item.key).sort((a, b) => a.key.localeCompare(b.key) || a.event.title.localeCompare(b.event.title));
+  $("restUpcoming").replaceChildren(); $("moreUpcoming").hidden=items.length<2;
+  let itemIndex=0;
+  for (const { event, key } of items) {
+    const entry = node("div", "", "entry");
+    entry.append(eventButton(event), node("p", gregorian.format(date(key)), "muted"), eventTiming(event, key));
+    if (event.official) entry.append(node("p", event.status, "muted"));
+    if(itemIndex++===0)upcoming.append(entry);else $("restUpcoming").append(entry);
+  }
+  if (!items.length) upcoming.append(node("p", "لا توجد مواعيد قادمة.", "empty"));
+}
+function chosenTheme() {
+  const theme = state.appearance?.theme;
+  return ['glass','black','gray','gold','teal','light','bloom','original'].includes(theme)?theme:'glass';
+}
+
+function render() {
+  today = todayKey();
+  document.documentElement.dataset.theme = chosenTheme();
+  $("todayLine").textContent = "اليوم · " + gregorian.format(date(today));
+  if (primarySpace === "work") {
+    renderWork();
+  } else if(primarySpace==="calendar") {
+    renderCalendar();
+    renderDetails();
+  } else if(primarySpace==="events")renderUpcoming();
+  document.dispatchEvent(new Event("jadwali-render"));
+}
+
+$("now").onclick = () => selectDay(todayKey());
+$("prev").onclick = () => selectDay(monthStart(month, -1));
+$("next").onclick = () => selectDay(monthStart(month, 1));
+$("monthView").onclick = () => { view = "month"; renderCalendar(); };
+$("listView").onclick = () => { view = "list"; renderCalendar(); };
+document.querySelectorAll("dialog .close").forEach(button => {
+  button.onclick = () => button.closest("dialog").close();
+});
+
+const shiftForm = $("shiftForm");
+const shiftField = name => shiftForm.elements.namedItem(name);
+const workDays = weekLabels.map((label, index) => {
+  const wrapper = node("label", "", "choice");
+  const input = node("input");
+  input.type = "checkbox";
+  wrapper.append(input, node("span", label));
+  $("daysOptions").append(wrapper);
+  return input;
+});
+function adjustWork() {
+  const mode = shiftField("mode").value;
+  for(const key of ["onWeeks","offWeeks"]) shiftField(key).disabled = mode!=="weeklyCycle";
+  const rotating = mode === "shift";$("cycleWeeks").hidden=mode!=="weeklyCycle";
+  const custom = mode === "custom";
+  $("rotationFields").hidden = !rotating;
+  for (const name of ["work", "rest", "first", "shiftName"]) shiftField(name).disabled = !rotating;
+  $("weekdays").hidden = !["weeklyCycle","fortnight","fixed","flex"].includes(mode);
+  $("monthlyFields").hidden=mode!=="monthly"; shiftField("monthdays").disabled=mode!=="monthly";
+  $("customCycle").hidden = !custom;
+  $("standardHours").hidden = custom;
+  for (const key of ["from", "to"]) shiftField(key).disabled = custom;
+  enablePhases(custom);
+}
+shiftField("mode").onchange = adjustWork;
+$("configure").onclick = () => {
+  const defaults = { start: selected, onWeeks:1,offWeeks:1, monthdays:"", work: 2, rest: 2, first: "work", mode: "shift", name: "", shiftName: "", from: "", to: "", days: [0, 1, 2, 3, 4] };
+  const rule = { ...defaults, ...state.shift };
+  rule.days ??= defaults.days;
+  for (const [name, value] of Object.entries(rule)) {
+    if (shiftField(name)) shiftField(name).value = value;
+  }
+  workDays.forEach((input, day) => { input.checked = rule.days.includes(day); });
+  $("removeShift").hidden = !state.shift;
+  $("workError").hidden = true;
+  renderPhases(rule.phases ?? mixedPreset());
+  adjustWork();
+  $("shiftDialog").showModal();
+};
+shiftForm.onsubmit = event => {
+  event.preventDefault();
+  const values = Object.fromEntries(new FormData(shiftForm));
+  const { mode, start, first, work, rest, from, to, name, shiftName } = values;
+  const days = workDays.flatMap((input, day) => input.checked ? [day] : []);
+  const error = $("workError");
+  error.textContent = "";
+  const phases = mode === "custom" ? readPhases() : null;
+  if (phases) {
+    error.textContent = validatePhases(phases);
+  } else if (mode==="monthly" && !monthNumbers(values.monthdays).length) {
+    error.textContent="أدخل أرقام أيام من ١ إلى ٣١.";
+  } else if (["weeklyCycle","fortnight","fixed","flex"].includes(mode) && !days.length) {
+    error.textContent = "اختر يوم عمل واحدًا على الأقل.";
+  } else if (invalidHours(from, to)) {
+    error.textContent = "أدخل وقت بداية ونهاية مختلفين، أو اترك الوقتين فارغين.";
+  }
+  error.hidden = !error.textContent;
+  if (error.textContent) return;
+  if(values.end&&values.end<start){error.hidden=false;error.textContent='نهاية الجدول تسبق البداية.';return}
+  const shift = {leaveColor:state.shift?.leaveColor,specialColor:state.shift?.specialColor,mode,start,from,to,name:name.trim(),days,end:values.end,workColor:values.workColor===(state.appearance?.work||tones.work[1])?'':values.workColor,restColor:values.restColor===(state.appearance?.rest||tones.rest[1])?'':values.restColor,onWeeks:+values.onWeeks||1,offWeeks:+values.offWeeks||1};
+  if (mode === "shift") Object.assign(shift, { first, work: Number(work), rest: Number(rest), shiftName: shiftName.trim() });
+  if (phases) shift.phases = phases;
+  if(mode==="monthly")shift.monthdays=monthNumbers(values.monthdays).join(",");
+  if(event.submitter?.id==='trialStart'){window.ShiftDemo.start(shift);return}
+  const creating=shiftForm.dataset.newSchedule==='true';const extras=[...(state.otherSchedules||[])];if(creating&&state.shift)extras.push({id:crypto.randomUUID(),shift:state.shift,overrides:state.workOverrides,visible:true});
+  if (save({ ...state, shift,otherSchedules:extras,workOverrides:creating?{}:state.workOverrides })) {
+    window.ShiftDemo?.reset();$("shiftDialog").close();
+    toast("تم حفظ جدول العمل.");
+  }
+};
+$("removeShift").onclick = () => {
+  if (confirm("إزالة جدول العمل؟") && save({ ...state, shift: null })) {
+    $("shiftDialog").close();
+    toast("تمت إزالة الجدول.");
+  }
+};
+$("addLeave").onclick = () => {
+  $("shiftDialog").close();
+  openEvent(null, "leave");
+};
+
+const officialForm = $("officialForm");
+const officialInputs = {};
+for (const [key, [label, icon]] of Object.entries(officialOptions)) {
+  const wrapper = node("label", "", "choice");
+  const input = node("input");
+  input.type = "checkbox";
+  officialInputs[key] = input;
+  wrapper.append(input, node("span", icon + " " + label));
+  $("officialOptions").append(wrapper);
+}
+$("officialSettings").onclick = () => {
+  const settings = publicSettings();
+  for (const [key, input] of Object.entries(officialInputs)) input.checked = settings[key];
+  officialForm.elements.namedItem("sector").value = settings.sector;
+  $("officialDialog").showModal();
+};
+officialForm.onsubmit = event => {
+  event.preventDefault();
+  const publicCalendar = Object.fromEntries(Object.entries(officialInputs).map(([key, input]) => [key, input.checked]));
+  publicCalendar.sector = officialForm.elements.namedItem("sector").value;
+  if (save({ ...state, publicCalendar })) $("officialDialog").close();
+};
+
+const appearanceForm = $("appearanceForm");
+$("appearance").onclick = () => {
+  appearanceForm.elements.namedItem("theme").value = chosenTheme();
+  appearanceForm.elements.namedItem("view").value = view;
+  for(const [k,[,base]] of Object.entries(tones))appearanceForm.elements.namedItem(k).value=state.appearance?.[k]||base;
+  $("appearanceDialog").showModal();
+};
+appearanceForm.onsubmit = event => {
+  event.preventDefault();
+  const appearance = Object.fromEntries(new FormData(appearanceForm));
+  if (save({ ...state, appearance })) {
+    view = appearance.view;
+    if (primarySpace === "calendar") renderCalendar();
+    $("appearanceDialog").close();
+  }
+};
+
+const eventForm = $("eventForm");
+const field = name => eventForm.elements.namedItem(name);
+for (const [value, [label, symbol]] of Object.entries(kinds)) {
+  const option = node("option", symbol + " " + label);
+  option.value = value;
+  field("type").append(option);
+}
+function calculateLeaveEnd(start, days) {
+  const count = Number(days);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(start) || !Number.isFinite(+date(start)) ||
+      !Number.isSafeInteger(count) || count < 1 || count > dayDiff(start, "9999-12-31") + 1) return "";
+  return moveDays(start, count - 1);
+}
+function adjustFields() {
+  const leave = field("type").value === "leave";
+  if (leave) field("repeat").value = "none";
+  $("repeatLabel").hidden = leave;
+  $("eventEndLabel").hidden = leave;
+  $("leaveDaysLabel").hidden = !leave;
+  $("leavePeriod").hidden = !leave;
+  field("end").disabled = leave || field("repeat").value !== "none";
+  $("intervalLabel").hidden = field("interval").disabled = field("repeat").value !== "custom";
+  field("end").min = field("start").value;
+  field("leaveDays").disabled = !leave;
+  field("leaveDays").required = leave;
+  field("leaveDays").setCustomValidity("");
+  const end = leave ? calculateLeaveEnd(field("start").value, field("leaveDays").value) : "";
+  $("leavePeriod").textContent = end
+    ? "آخر يوم إجازة: " + gregorian.format(date(end)) + " · " + hijri.format(date(end))
+    : "";
+  $("saveEvent").textContent = leave ? "حفظ الإجازة" : "حفظ الموعد";
+}
+function openEvent(event, type = "personal") {
+  editing = event?.id ?? null;
+  eventForm.reset();
+  field("title").setCustomValidity("");
+  const values = event ?? { start: selected, type, repeat: "none", title: type === "leave" ? "إجازة" : "" };
+  for (const name of ["title", "start", "end", "type", "repeat", "notes", "time"]) {
+    if (values[name] !== undefined) field(name).value = values[name];
+  }
+  field("interval").value=values.interval||2;
+  const leave = values.type === "leave";
+  field("leaveDays").value = leave && event ? dayDiff(event.start, event.end) + 1 : 1;
+  $("eventTitle").textContent = leave ? (editing ? "تعديل الإجازة" : "إضافة إجازة") : (editing ? "تعديل الموعد" : "إضافة موعد");
+  $("removeEvent").hidden = !editing;
+  adjustFields();
+  $("eventDialog").showModal();
+}
+$("add").onclick = () => openEvent();
+for (const name of ["type", "start", "repeat"]) field(name).onchange = adjustFields;
+field("start").oninput = field("leaveDays").oninput = adjustFields;
+field("title").oninput = () => field("title").setCustomValidity("");
+eventForm.onsubmit = event => {
+  event.preventDefault();
+  const { title, start, end, type, repeat, notes, leaveDays } = Object.fromEntries(new FormData(eventForm));
+  const lastDay = type === "leave" ? calculateLeaveEnd(start, leaveDays) : end || start;
+  if (!lastDay) {
+    field("leaveDays").setCustomValidity("أدخل عدد أيام صحيحًا ضمن نطاق التاريخ.");
+    field("leaveDays").reportValidity();
+    return;
+  }
+  if (!title.trim()) {
+    field("title").setCustomValidity("أدخل اسم الموعد.");
+    field("title").reportValidity();
+    return;
+  }
+  const saved = { id: editing ?? Array.from(crypto.getRandomValues(new Uint32Array(4)), value => value.toString(16).padStart(8, "0")).join(""), title: title.trim(), start, end: lastDay, type, repeat, ...(repeat==="custom"?{interval:+field("interval").value}:{}), time:field("time").value, notes: notes.trim() };
+  const events = editing ? state.events.map(item => item.id === editing ? saved : item) : [...state.events, saved];
+  const alarms = alarmsForChangedEvent(editing, saved);
+  if (save({ ...state, events, alarms })) {
+    selectDay(start);
+    $("eventDialog").close();
+    toast(type === "leave" ? "تم حفظ الإجازة." : "تم حفظ الموعد.");
+  }
+};
+$("removeEvent").onclick = () => {
+  if (confirm("حذف هذا الموعد؟") && save({ ...state, events: state.events.filter(event => event.id !== editing), alarms: alarmsForChangedEvent(editing, null) })) {
+    $("eventDialog").close();
+    toast("تم حذف الموعد.");
+  }
+};
+let installPrompt;
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPrompt = event;
+});
+$("install").onclick = async () => {
+  if (installPrompt) {
+    const prompt = installPrompt;
+    installPrompt = null;
+    await prompt.prompt();
+  } else {
+    $("installDialog").showModal();
+  }
+};
+window.addEventListener("appinstalled", () => { $("install").hidden = true; });
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) $("install").hidden = true;
+document.addEventListener("visibilitychange", () => { if (!document.hidden && today !== todayKey()) render(); });
+setInterval(() => {
+  if (today !== todayKey()) render();
+}, 60000);
+initWork();
+render();
+
+</script>
+<script>
+"use strict";
+
+const alarmForm = $("alarmForm");
+const alarmField = name => alarmForm.elements.namedItem(name);
+const alarmState = () => state.alarms ?? {};
+const alarmId = (event, key) => event.id + "@" + key;
+let alarmTarget;
+let audioContext;
+let alertInProgress = false;
+
+function alarmsForChangedEvent(id, replacement) {
+  return Object.fromEntries(Object.entries(alarmState()).flatMap(([key, alarm]) => {
+    if (alarm.eventId !== id) return [[key, alarm]];
+    if (!replacement) return [];
+    const matches=happens(replacement,alarm.occurrence);
+    return matches ? [[key, { ...alarm, title: replacement.title }]] : [];
+  }));
+}
+
+function syncAlarmControls() {
+  const now = Date.now();
+  for (const button of document.querySelectorAll("[data-alarm-id]")) {
+    const alarm = alarmState()[button.dataset.alarmId];
+    const scheduled = alarm && alarm.at > now;
+    button.textContent = scheduled ? "تنبيه محفوظ" : "تنبيه صوتي";
+    button.classList.toggle("alarm-set", Boolean(scheduled));
+  }
+}
+
+function alarmError(message) {
+  $("alarmError").textContent = message;
+  $("alarmError").hidden = !message;
+}
+
+function openAlarm(event, key) {
+  const id = alarmId(event, key);
+  const existing = alarmState()[id];
+  alarmTarget = { id, event, key };
+  $("alarmEvent").textContent = event.title + " · " + gregorian.format(date(key));
+  alarmField("date").min = todayKey();
+  alarmField("date").max = key;
+  alarmField("date").value = existing?.date ?? key;
+  const soon = new Date(Date.now() + 120000);
+  const hhmm = [soon.getHours(), soon.getMinutes()].map(value => String(value).padStart(2, "0")).join(":");
+  alarmField("time").value = existing?.time ?? (key === todayKey() ? hhmm : "09:00");
+  $("removeAlarm").hidden = !existing;
+  alarmError("");
+  $("alarmDialog").showModal();
+}
+
+function soundStatus() {
+  const ready = audioContext?.state === "running";
+  $("soundStatus").textContent = ready ? "الصوت مفعّل" : "تفعيل الصوت";
+  $("soundStatus").disabled = ready;
+}
+
+async function enableAudio() {
+  try {
+    const Context = window.AudioContext ?? window.webkitAudioContext;
+    if (!Context) return false;
+    if (!audioContext) {
+      audioContext = new Context();
+      audioContext.addEventListener("statechange", soundStatus);
+    }
+    if (audioContext.state !== "running") {
+      // A gesture is required by mobile browsers before audio can be scheduled.
+      await audioContext.resume();
+    }
+    return audioContext.state === "running";
+  } catch {
+    return false;
+  } finally {
+    soundStatus();
+  }
+}
+
+function chime() {
+  const start = audioContext.currentTime;
+  for (const [index, pitch] of (state.preferences?.tone==='soft'?[440,550]:state.preferences?.tone==='single'?[740]:[660,880,990]).entries()) {
+    const tone = audioContext.createOscillator();
+    const gain = audioContext.createGain();
+    const at = start + index * 0.15;
+    tone.frequency.value = pitch;
+    tone.connect(gain);
+    gain.connect(audioContext.destination);
+    gain.gain.setValueAtTime(0.001, at);
+    gain.gain.exponentialRampToValueAtTime(0.18, at + 0.025);
+    gain.gain.exponentialRampToValueAtTime(0.001, at + 0.22);
+    tone.start(at);
+    tone.stop(at + 0.23);
+  }
+}
+
+function checkAlarms() {
+  if (audioContext?.state !== "running" || alertInProgress) return;
+  const now = Date.now();
+  const alarms = { ...alarmState() };
+  const due = Object.values(alarms).filter(alarm => !alarm.fired && alarm.at <= now && now - alarm.at < 5 * 60000);
+  if (!due.length) return;
+  alertInProgress = true;
+  try {
+    for (const alarm of due) alarms[alarm.id] = { ...alarm, fired: true };
+    if (save({ ...state, alarms })) {
+      chime();
+      toast("حان موعد التنبيه · " + due.map(alarm => alarm.title).join("، "));
+    }
+  } finally {
+    alertInProgress = false;
+  }
+}
+
+$("soundStatus").onclick = async () => {
+  if (await enableAudio()) checkAlarms();
+  else toast("تعذّر تفعيل الصوت في هذا المتصفح.");
+};
+$("testSound").onclick = async () => {
+  if (await enableAudio()) {
+    alarmError("");
+    chime();
+  } else alarmError("تعذّر تشغيل الصوت في هذا المتصفح.");
+};
+alarmForm.onsubmit = async event => {
+  event.preventDefault();
+  alarmError("");
+  const target = alarmTarget;
+  const day = alarmField("date").value;
+  const time = alarmField("time").value;
+  const at = +new Date(day + "T" + time + ":00");
+  if (!Number.isFinite(at) || at <= Date.now() || day > target.key) {
+    alarmError("اختر وقتًا قادمًا في يوم المناسبة أو قبله.");
+    return;
+  }
+  const audioReady = await enableAudio();
+  if (alarmTarget !== target || !$("alarmDialog").open) return;
+  const alarm = { id: target.id, eventId: target.event.id, occurrence: target.key, title: target.event.title, date: day, time, at, fired: false };
+  const alarms = { ...alarmState(), [alarm.id]: alarm };
+  if (save({ ...state, alarms })) {
+    $("alarmDialog").close();
+    toast(audioReady ? "تم حفظ التنبيه الصوتي." : "تم حفظ التنبيه. فعّل الصوت ليعمل أثناء فتح التطبيق.");
+  }
+};
+$("removeAlarm").onclick = () => {
+  const alarms = { ...alarmState() };
+  delete alarms[alarmTarget.id];
+  if (save({ ...state, alarms })) {
+    $("alarmDialog").close();
+    toast("تمت إزالة التنبيه.");
+  }
+};
+document.addEventListener("jadwali-render", syncAlarmControls);
+document.addEventListener("visibilitychange", checkAlarms);
+setInterval(checkAlarms, 1000);
+syncAlarmControls();
+
+</script>
+<script>
+function parseFeed(text) {
+  if (!/^BEGIN:VCALENDAR\s*$/mi.test(text)) throw Error('الملف ليس تقويم iCalendar.');
+  const events = [];
+  let skipped = 0;
+  const unfolded = text.replace(/\r?\n[ \t]/g, '');
+  function calendarDate(value) {
+    const match = value.match(/^(\d{4})(\d{2})(\d{2})(?:$|T)/);
+    if (!match) return '';
+    const key = match.slice(1).join('-');
+    const stamp = date(key);
+    return Number.isFinite(+stamp) && keyOf(stamp) === key ? key : '';
+  }
+  for (const block of unfolded.match(/BEGIN:VEVENT[\s\S]*?END:VEVENT/gi) || []) {
+    if (/^RRULE[:;]/mi.test(block)) { skipped++; continue; }
+    const get = field => block.match(new RegExp('^' + field + '(?:;[^:\\r\\n]+)?:([^\\r\\n]+)', 'mi'))?.[1] || '';
+    const start = calendarDate(get('DTSTART'));
+    const name = get('SUMMARY').replace(/\\n/gi,' ').replace(/\\([,;\\])/g,'$1').trim();
+    if (!start || !name || get('STATUS') === 'CANCELLED') continue;
+    const endText = get('DTEND'), last = calendarDate(endText);
+    const end = last > start && (/^\d{8}$/.test(endText) || /T000000Z?$/.test(endText)) ? moveDays(last,-1) : last;
+    events.push({date:start, end:end >= start ? end : start, name});
+  }
+  return {events, skipped};
+}
+
+</script>
+<script>
+const tones = {work:['عمل','#dedfe2'],rest:['راحة','#353639'],leave:['إجازة','#bfc4d0'],holiday:['عطلة رسمية','#92bafb'],weekend:['نهاية الأسبوع','#899ec0']};
+const spaces = ['work','finance','calendar','climate','settings'];
+function displaySpace(id){
+  primarySpace=id;
+  for(const space of spaces) $(space+'Space').hidden=space!==id;
+  document.querySelectorAll('#dock button').forEach(b=>{if(b.dataset.space===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+  $('topActions').hidden=id!=='calendar';
+  if(id==='climate')$('seasonDate').value=selected;
+  render();
+  if(id==='finance')resizeFin();
+  window.scrollTo(0,0);
+}
+const seasonStarts=[['01-15','الشبط'],['02-10','العقارب'],['03-21','الحميمين'],['04-16','الذراعين'],['05-12','الثريا'],['06-07','التويبع'],['06-20','الجوزاء'],['07-16','المرزم'],['07-29','الكليبين'],['08-24','سهيل'],['10-16','الوسم'],['12-07','المربعانية']];
+function seasonFor(key){
+  const year=Number(key.slice(0,4));
+  const edges=[year-1,year,year+1].flatMap(y=>seasonStarts.map(([md,name])=>({key:y+'-'+md,name})));
+  const next=edges.findIndex(edge=>edge.key>key);
+  const start=edges[next-1],end=edges[next];
+  return {name:start.name,day:dayDiff(start.key,key)+1,start:start.key,end:moveDays(end.key,-1),next:end.name,remaining:dayDiff(key,end.key)};
+}
+function seasonBadge(key){const season=seasonFor(key);return node('span',num.format(season.day)+' '+season.name,'season-tag')}
+function renderSeason(){
+  const key=$('seasonDate').value||selected, s=seasonFor(key), container=$('seasonInfo');
+  container.replaceChildren(node('h2',num.format(s.day)+' '+s.name,'season-figure'),node('p',weekDate(s.start)+' – '+weekDate(s.end)),node('p','باقي '+num.format(s.remaining)+' يوم على '+s.next,'muted'));
+  for(const [md,name] of seasonStarts){const row=node('div','','season-row');row.append(node('b',name),node('span',weekDate(key.slice(0,4)+'-'+md)));container.append(row)}
+  const source=node('a','مرجع المواسم الشعبية');source.href='https://www.saudiweather.net/weather/sa/OESK';source.target='_blank';source.rel='noopener';container.append(node('small','تواريخ المواسم تقريبية. '),source);
+}
+function extraDayCard(key){
+  const info=node('div','','selected-day-card'), d=labelsFor(key);
+  info.append(node('strong',gregorian.format(date(key))),node('p',hijri.format(date(key)),'muted'));
+  const tags=node('div','','day-tags');
+  tags.append(seasonBadge(key));
+  if(d.assignment.kind)tags.append(node('span',assignmentTitle(d.assignment),'season-tag'));
+  if(d.leave&&d.assignment.cycleKind)tags.append(node('span','أصل الجدول: '+leaveCycleLabel(d.assignment),'season-tag'));
+  if(isDuty(d.assignment)){if(state.shift?.name)tags.append(node('span',state.shift.name,'season-tag'));const time=workHours(d.assignment)||d.assignment.from;if(time)tags.append(node('span',time,'season-tag'))}
+  info.append(tags);
+  if(d.assignment.note)info.append(node('p',d.assignment.note,'muted'));
+  for(const e of [...d.events,...d.official])info.append(node('p',e.title+(e.time?' · '+e.time:'')+(e.notes?' · '+e.notes:''),'card-event'));
+  return info;
+}
+
+function resizeFin(){if(primarySpace==='finance')requestAnimationFrame(()=>{const frame=$('fin');try{frame.style.height=Math.max(660,frame.contentDocument.body.scrollHeight+30)+'px'}catch{}})}
+function applyAppearance(){
+  for(const [k,[,base]] of Object.entries(tones)){const color=state.appearance?.[k];document.documentElement.style.setProperty('--jd-'+k,/^#[0-9a-f]{6}$/i.test(color)?color:base)}
+  try{$('fin').contentDocument.documentElement.dataset.theme=chosenTheme()}catch{}
+}
+function financeAction(method){displaySpace('finance');const frame=$('fin');const win=frame.contentWindow;try{if(typeof win[method]==='function')win[method]();else frame.addEventListener('load',()=>win[method](),{once:true})}catch{toast('افتح إجراء الراتب من تبويب الراتب مباشرة.')}}
+const commands={
+  appearance:()=> $('appearance').click(),work:()=> $('configure').click(),override:()=>openOverride(),leave:()=>openEvent(null,'leave'),
+  event:()=>openEvent(),feed:()=>{showFeeds();$('feedDialog').showModal()},official:()=> $('officialSettings').click(),install:()=> $('install').click(),
+  sound:async()=>{const ok=await enableAudio();if(ok){chime();checkAlarms()}toast(ok?'تم تفعيل الصوت أثناء فتح التطبيق.':'تعذّر تشغيل الصوت.')},
+  salary:()=>financeAction('salarySetup'),allowance:()=>financeAction('allowanceSetup'),deduction:()=>financeAction('deductionSetup'),loan:()=>financeAction('addLoan'),
+  financeEdit:()=>financeAction('edit'),financeImport:()=>financeAction('importFile'),financeExport:()=>financeAction('exportData'),financeClear:()=>financeAction('clearData'),
+  reset:()=>{if(confirm('هل تريد مسح بيانات التقويم والدوام والتنبيهات على هذا الجهاز؟')){save({shift:null,events:[],glassMigrated:true});view='month';selectDay(todayKey())}}
+};
+const groups=[['المظهر والتقويم',[['appearance','المظهر وألوان الأيام'],['official','المناسبات الرسمية'],['event','إضافة مناسبة'],['feed','التقاويم المستوردة'],['sound','تفعيل وتجربة التنبيه الصوتي']]],['تقويم العمل',[['work','جدول العمل والمناوبات'],['override','تخصيص اليوم المحدد'],['leave','إضافة إجازة']]],['الراتب والالتزامات',[['salary','الراتب الأساسي والدعم'],['allowance','البدلات التفصيلية'],['deduction','الحسميات'],['loan','إضافة التزام']]],['بيانات الجهاز',[['financeEdit','تعديل البيانات المالية'],['financeImport','استيراد بيانات مالية'],['financeExport','تصدير البيانات المالية'],['install','تثبيت جدولي'],['reset','مسح بيانات التقويم'],['financeClear','مسح البيانات المالية']]]];
+function actionButton(id,label){const b=node('button',label);b.type='button';b.onclick=()=>{if($('guideDialog').open)$('guideDialog').close();commands[id]()};return b}
+for(const [title,items] of groups){const group=node('section','','panel setting-section'),actions=node('div','','settings-actions');group.append(node('h2',title),actions);for(const [id,label] of items)actions.append(actionButton(id,label));$('settingGroups').append(group)}
+const guides=[
+ ['work','كيف أضيف جدول دوام؟','سمِّ العمل وحدّد بداية الدورة. في دورة الشفتات أضف مراحل العمل والراحة بالترتيب. وللأسبوعين اختر أيام الدوام داخل أسبوعي العمل.'],
+ ['salary','كيف أضيف الراتب؟','أدخل الأساسي ويوم الصرف، ثم أضف الدعم إذا وجد. افتح شهرًا من تقويم الراتب لمراجعة التفاصيل.'],
+ ['allowance','كيف أضيف بدلًا؟','أدخل اسم البدل، واختر مبلغًا ثابتًا أو نسبة من الأساسي وحدد أشهر الاستحقاق.'],
+ ['loan','كيف أتابع الالتزامات؟','أدخل مبلغ القسط ومدته. اختر احتسابه ضمن الاستقطاع البنكي حتى يظهر في مؤشر النسبة.'],
+ ['event','كيف أضيف مناسبة؟','اكتب الاسم والتاريخ، واختر تكرارها إن رغبت. من قائمة القادم تقدر تحدد وقت التنبيه.'],
+ ['feed','كيف أضيف تقويمًا من الإنترنت؟','الصق رابط ICS المنشور أو اختر ملف التقويم من جهازك. يظهر عدد المناسبات بعد الاستيراد.']];
+for(const [id,q,a] of guides){const d=node('details');d.append(node('summary',q),node('p',a,'muted'),actionButton(id,'ابدأ الإضافة'));$('guideBody').append(d)}
+$('guide').onclick=()=>$('guideDialog').showModal();
+$('feedTop').onclick=commands.feed;
+$('moreUpcoming').textContent='بقية المواعيد القادمة';$('moreUpcoming').onclick=()=>$('upcomingDialog').showModal();
+$('seasonDate').onchange=()=>{if($('seasonDate').value)renderSeason()};
+$('fin').addEventListener('load',()=>{applyAppearance();try{new ResizeObserver(resizeFin).observe($('fin').contentDocument.body)}catch{}});
+$('dock').onclick=e=>{const b=e.target.closest('button[data-space]');if(b)displaySpace(b.dataset.space)};
+function showFeeds(){
+ const box=$('feedList');box.replaceChildren();$('importNote').textContent='';
+ for(const f of state.feeds||[]){const row=node('div','','season-row');row.append(node('span',f.name));const remove=node('button','إزالة');remove.type='button';remove.onclick=()=>{if(!confirm('إزالة التقويم ومناسباته؟'))return;const ids=new Set(state.events.filter(e=>e.feedId===f.id).map(e=>e.id));if(save({...state,events:state.events.filter(e=>!ids.has(e.id)),alarms:Object.fromEntries(Object.entries(state.alarms||{}).filter(([,a])=>!ids.has(a.eventId))),feeds:state.feeds.filter(item=>item.id!==f.id)}))showFeeds()};row.append(remove);box.append(row)}
+}
+$('importCalendar').onsubmit=async e=>{
+ e.preventDefault();const form=e.target,button=form.querySelector('.primary'),file=form.elements.file.files[0],url=form.elements.url.value.trim(),name=form.elements.name.value.trim();if(!name)return;
+ button.disabled=true;$('importNote').textContent='جارٍ استيراد المناسبات…';
+ try{let data;if(file)data=await file.text();else{if(!/^https:\/\//i.test(url))throw Error('اختر ملفًا أو أدخل رابط HTTPS.');const r=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('تعذّر تنزيل الرابط.');data=await r.text()}
+ const {events,skipped}=parseFeed(data);if(!events.length)throw Error('لا توجد مناسبات مؤرخة قابلة للاستيراد.');const feeds=state.feeds||[],existing=feeds.find(f=>file?f.name===name&&!f.url:f.url===url),id=existing?.id||crypto.randomUUID();const entries=events.map(item=>({id:id+'|'+item.date+'|'+item.name,feedId:id,start:item.date,end:item.end||item.date,title:item.name,type:'occasion',repeat:'none',notes:name}));const unique=[...new Map(entries.map(i=>[i.id,i])).values()];const nextEvents=[...state.events.filter(ev=>ev.feedId!==id),...unique];const deleted=new Set(state.events.filter(ev=>ev.feedId===id&&!unique.some(x=>x.id===ev.id)).map(ev=>ev.id));if(save({...state,events:nextEvents,alarms:Object.fromEntries(Object.entries(state.alarms||{}).filter(([,a])=>!deleted.has(a.eventId))),feeds:[...feeds.filter(f=>f.id!==id),{id,url:file?'':url,name}]})){showFeeds();$('importNote').textContent='تم استيراد '+num.format(unique.length)+' مناسبة.'+(skipped?' تم تجاوز '+num.format(skipped)+' قاعدة تكرار.':'');form.reset()}
+ }catch(error){$('importNote').textContent='تعذّر الاستيراد. '+(error instanceof TypeError?'تحقق من الرابط أو اختر ملف ICS من جهازك.':error.message)}finally{button.disabled=false}
+};
+document.addEventListener('jadwali-render',()=>{applyAppearance();if(primarySpace==='calendar')$('dailyCard').replaceChildren(extraDayCard(selected));if(primarySpace==='climate')renderSeason()});
+displaySpace('calendar');
+
+</script><script src="engine.js"></script><script src="climate-data.js"></script><script src="holiday-feed.js"></script><script src="shell.js"></script><script src="weather-prayer.js"></script><script src="home.js"></script><script src="planner.js"></script><script src="vault.js"></script><script src="jd-icons.js"></script><script src="liquid-model.js"></script><script src="liquid.js"></script><script src="monthly.js"></script><script src="signature-widget.js"></script><script src="signature-options.js"></script><script src="dinggao-optics.js"></script><script src="v3.js"></script><script src="studio-next.js"></script><script src="flow-next.js"></script><script src="moments-next.js"></script><script src="vendor/leaflet.js"></script><script src="vendor/suncalc.js"></script><script src="suite.js"></script><script src="atlas.js"></script><script src="controls.js?v=silk1"></script><script src="shift-lab.js"></script><script src="gestures.js"></script><script src="extras.js?v=silk1"></script><script src="prism.js?v=silk1"></script><script src="complete.js?v=silk1"></script><script>if('serviceWorker' in navigator && location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{});</script></body>
+</html>

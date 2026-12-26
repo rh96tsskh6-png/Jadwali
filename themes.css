@@ -1,0 +1,29 @@
+
+.beta{font-size:.44em;vertical-align:middle;border:1px solid #f5e3af50;border-radius:1em;padding:.17em .55em;color:#f3dfa2}
+.appearance{margin:1rem 0;padding:.85rem;border:1px solid #ffffff26;border-radius:18px;background:#ffffff08}
+.appearance select{display:block;margin-top:.55rem;max-width:100%}
+#cycleFields[hidden]{display:none!important}
+#workHelp{display:block;line-height:1.6;margin:.45rem 0 .85rem}
+html[data-theme="black"]{--theme-bg:#101010;--theme-panel:#191919;--theme-edge:#fff2;--theme-light:#ffffff0d;--theme-text:#f4f4f4;--theme-nav:#171717ee;--theme-default-day:#242424}
+html[data-theme="gray"]{--theme-bg:#292a2e;--theme-panel:#34353a;--theme-edge:#dedee944;--theme-light:#d8d8e91c;--theme-text:#f4f4f6;--theme-nav:#34363bed;--theme-default-day:#41434a}
+html[data-theme="gold"]{--theme-bg:#211a10;--theme-panel:#33291b;--theme-edge:#d6ac6859;--theme-light:#d4a7581a;--theme-text:#fff1ce;--theme-nav:#342817ed;--theme-default-day:#453621}
+html:not([data-theme="glass"]) body{background:var(--theme-bg);color:var(--theme-text)}
+html:not([data-theme="glass"]) #calendar .panel,html:not([data-theme="glass"]) #settings.panel,html:not([data-theme="glass"]) body section:not(.hide):not(#calendar):not(#finance):not(#settings):not(.appearance){background:var(--theme-panel);border-color:var(--theme-edge)}
+html:not([data-theme="glass"]) nav,html:not([data-theme="glass"]) dialog{background:var(--theme-nav);border-color:var(--theme-edge);color:var(--theme-text)}
+html:not([data-theme="glass"]) #calendar .cal .cell:not(.work):not(.rest):not(.leave){background:var(--theme-default-day);border-color:var(--theme-edge);color:var(--theme-text)}
+html[data-theme="gold"] #calendar .cal .cell.work{background:#795a25;color:#fff3d7;border-color:#d6ac6888}
+html:not([data-theme="glass"]) .appearance{background:var(--theme-light);border-color:var(--theme-edge)}
+
+.color-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:.7rem 0}
+.color-grid label{display:flex;align-items:center;justify-content:space-between;gap:.45rem;padding:.35rem .5rem;border-radius:.75rem;background:#ffffff10}
+.color-grid input[type=color]{min-width:2.3rem;width:2.65rem;height:2rem;padding:0;border:1px solid #ffffff45;border-radius:.4rem;flex:none}
+#colorFeedback:empty,#customWorkFields[hidden]{display:none!important}
+.weekday-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem .75rem}
+.weekday-checks label{display:flex;align-items:center;gap:.35rem;margin:.25rem 0}
+.weekday-checks input[type=checkbox]{width:1rem;height:1rem;margin:0;flex:none}
+#calendar .cal .cell{position:relative}
+#calendar .cal .cell small{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#calendar .cal .cell.weekend::after{content:"";position:absolute;inset-block-start:4px;inset-inline-end:4px;width:5px;height:5px;border-radius:50%;background:var(--day-weekend,#79a7e8);box-shadow:0 0 0 1px #0009;pointer-events:none}
+html[data-custom-work] #calendar .cal .cell.work{background:var(--day-work);color:var(--ink-work)}
+html[data-custom-rest] #calendar .cal .cell.rest{background:var(--day-rest);color:var(--ink-rest)}
+html[data-custom-leave] #calendar .cal .cell.leave{background:var(--day-leave);color:var(--ink-leave)}

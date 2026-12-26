@@ -1,0 +1,178 @@
+/* Month and day detail */
+.wm-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(265px,30%);gap:18px;align-items:start}
+.wm-layout>*{min-width:0}
+#workSpace .work-hero{border:0;background:none;box-shadow:none;padding:4px 2px 12px;margin:0;backdrop-filter:none}
+#workCycle{font-size:.95rem}
+.wm-actions,.wm-top,.wm-top>div+div,.sheet-actions,.day-badges,.season-nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.wm-actions button,.wm-top button,.sheet-actions button{min-height:42px}
+.wm-top{justify-content:space-between;padding:18px 15px 9px;flex-wrap:nowrap}
+.wm-top h2,.wm-top small{margin:0}
+.wm-top h2{font-size:1.35rem;line-height:1.35}
+.wm-top h2:after{content:"⌄";font-size:1rem;display:inline-block;margin-inline-start:6px;color:var(--accent)}
+.wm-top small{color:var(--muted);font-size:.86rem;line-height:1.5}
+.wm-top>div:first-child{position:relative;min-width:0}
+.wm-top>div+div{flex-wrap:nowrap;flex:none}
+.wm-top>div:focus-within:first-child{outline:2px solid var(--accent);border-radius:10px}
+#wmPick{opacity:0;position:absolute;inset:0;width:100%;height:100%;min-width:0;margin:0;cursor:pointer}
+#workPrev,#workNext,.season-nav button:not(:nth-child(2)){min-width:40px;min-height:40px;padding:0;font-size:1.45rem;line-height:1}
+#wmDays,.agenda-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center;touch-action:pan-y pinch-zoom;padding:0 12px}
+.wm-name{font-size:.93rem;color:var(--muted);padding:6px 0}
+[data-tone]{--tone:var(--muted)}
+[data-tone=work]{--tone:var(--wm-work,var(--jd-work))}
+[data-tone=rest]{--tone:var(--wm-rest,var(--jd-rest))}
+[data-tone=leave]{--tone:var(--jd-leave)}
+[data-tone=meeting],[data-tone=special]{--tone:var(--event-tint,#cbb8ff)}
+[data-tone=empty][data-weekend=true]{--tone:var(--jd-weekend)}
+#workMonth #wmDays .wm-cell,.day-badges b,#calendar .agenda-list button[data-tone]{
+ background:linear-gradient(150deg,color-mix(in srgb,var(--tone) 27%,transparent),color-mix(in srgb,var(--tone) 7%,transparent));
+ color:color-mix(in srgb,var(--tone) 50%,var(--text));
+ border:1px solid color-mix(in srgb,var(--tone) 38%,transparent);border-radius:16px;
+ box-shadow:inset 0 1px 1px #ffffff29,inset 0 -2px 7px #0001
+}
+#workMonth #wmDays .wm-cell{position:relative;min-width:0;padding:4px 0;display:flex;align-items:center;justify-content:center;flex-direction:column;
+ line-height:1.32;min-height:85px;gap:4px;white-space:normal;overflow:hidden}
+#workMonth #wmDays [data-tone=empty]:not([data-weekend=true]){background:var(--film);border-color:var(--line)}
+#workMonth #wmDays .wm-out{opacity:.42}
+#workMonth #wmDays .wm-cell[data-official]{border-color:var(--jd-holiday);border-block-end-width:3px}
+.wm-cell[data-manual]:before{content:"";position:absolute;top:1px;height:3px;width:36%;border-radius:5px;background:var(--accent)}
+#workMonth #wmDays [aria-current=date],#calendar .schedule-month .schedule-day[aria-current=date]{
+ box-shadow:inset 0 0 0 2px #ffe3a1,inset 0 2px 8px #fff5,0 0 16px #fcd2762e;z-index:1
+}
+#workMonth #wmDays [aria-pressed=true]{outline:1px solid var(--text);outline-offset:-3px}
+.wm-numbers{display:flex;align-items:baseline;gap:6px}
+.wm-numbers b{font-size:1.32rem;font-variant-numeric:tabular-nums}
+.wm-numbers small,.wm-base{font-size:.84rem}
+.wm-kind{font-size:.92rem;font-weight:650}
+.wm-time{font-size:.78rem;direction:ltr}
+#wmStats,.season-stats{display:flex;gap:7px;justify-content:space-around;flex-wrap:wrap}
+#wmStats{padding:14px 12px}
+.wm-stat{display:grid;flex:1 1 auto;align-content:center;justify-items:center;text-align:center;gap:2px;padding:8px 4px;border-radius:16px;background:var(--film);border:1px solid var(--line)}
+.wm-stat b{font-size:1.18rem;color:color-mix(in srgb,var(--tone) 52%,var(--text))}
+.wm-stat small{font-size:.86rem}
+#wmNote:not(:empty){padding:0 15px 15px;font-size:.87rem;color:var(--muted)}
+.wm-side #workOverview{grid-template-columns:1fr;margin:0;gap:10px}
+.wm-side .work-tile{padding:15px;min-width:0;overflow-wrap:anywhere}
+.wm-tools details,.season-cards{scroll-margin-top:86px}
+.wm-tools .setting-section{margin:10px 0;padding:14px}
+.wm-tools .jd-studio,.wm-tools .jd-tools{box-shadow:none;border:0;padding:0;background:none;margin:0}
+.wm-tools .jd-between{flex-wrap:wrap}
+.wm-tools .jd-choices button{width:100%;font-size:.94rem}
+.wm-tools .jd-duty{font-size:.76rem;border-radius:10px}
+.wm-tools .jd-week{gap:3px}
+.wm-tools .jd-studio label{width:100%;justify-content:space-between}
+.wm-tools .jd-week-nav{flex:1;justify-content:space-between}
+.wm-tools .jd-stack>button{min-width:0;white-space:normal}
+#calendarSpace .controls{padding:5px 14px 9px;align-items:center;justify-content:space-between;gap:6px}
+#calendarSpace .segmented button{padding:5px 11px;min-height:36px;font-size:.91rem}
+#calendar .schedule-month .schedule-day[data-status=work],#calendar .schedule-month .schedule-day[data-status=rest]{
+ background:linear-gradient(155deg,color-mix(in srgb,var(--tone) 36%,transparent),color-mix(in srgb,var(--tone) 10%,transparent) 70%,color-mix(in srgb,var(--tone) 22%,transparent));
+ border-color:color-mix(in srgb,var(--tone) 45%,transparent);color:color-mix(in srgb,var(--text) 67%,var(--tone))
+}
+#calendar .schedule-month .schedule-day.has-event:before{inset-inline-end:3px;top:5px;width:6px;height:2px}
+#calendarSpace:has(#weekView[aria-pressed=true]) :is(.legend-row,.month-stats){display:none}
+#calendar .agenda-days button{display:grid;place-items:center;min-width:0;gap:3px;min-height:84px;padding:6px 0;border-radius:18px;color:var(--text);background:var(--film);box-shadow:var(--lift);border:1px solid var(--rim)}
+#calendar .agenda-days [aria-pressed=true]{background:linear-gradient(145deg,#46b092,#175b53);color:white;border-color:#96f5d4;box-shadow:inset 0 1px 4px #fff6,0 0 12px #3efbc729}
+.agenda-days b{font-size:1.22rem}
+.agenda-days small{font-size:.83rem}
+.agenda-list{display:grid;gap:10px;padding:14px}
+#calendar .agenda-list button[data-tone]{display:flex;text-align:start;align-items:center;gap:12px;width:100%;padding:16px}
+.agenda-list button span{display:grid;gap:4px;overflow-wrap:anywhere}
+.agenda-list button time{min-width:76px;text-align:center;font-size:.86rem;padding-inline-end:10px;border-inline-end:1px solid var(--rim)}
+#calendar .agenda-title{font-size:.93rem;background:none;border:none;box-shadow:none;color:var(--accent);width:fit-content}
+#daySheet[open]{border-radius:28px 28px 0 0;inset:auto 0 0;margin:0 auto;width:min(100%,680px);max-width:100%;max-height:85dvh;overflow:auto;overscroll-behavior:contain;
+ padding:10px 20px calc(20px + env(safe-area-inset-bottom));background:linear-gradient(150deg,#ffffff0e,transparent),var(--surface)}
+#daySheet .dialog-head{touch-action:none;position:relative;padding-top:12px}
+#daySheet .dialog-head:before{content:"";position:absolute;top:0;left:calc(50% - 26px);width:52px;height:5px;background:var(--muted);border-radius:10px;opacity:.6}
+#sheetInfo .selected-day-card>strong{display:block;font-size:1.4rem}
+#sheetInfo .selected-day-card>.muted{margin:.25rem 0}
+.day-badges{margin-block:14px}
+.day-badges b{border-radius:30px;padding:9px 18px;font-size:1.05rem}
+#sheetInfo .detail-grid{grid-template-columns:1fr 1fr}
+#sheetInfo .detail-tile{min-width:0;overflow-wrap:anywhere}
+#sheetInfo .detail-tile h3{font-size:.96rem}
+.sheet-actions{margin-top:12px}
+.sheet-actions button{flex:1 1 auto}
+@keyframes sheet-rise{from{transform:translateY(50%);opacity:0}to{transform:translateY(0);opacity:1}}
+@media(prefers-reduced-motion:no-preference){#daySheet[open]{animation:sheet-rise .35s var(--jd-ease)}}
+@media(max-width:950px){
+ .wm-layout{grid-template-columns:1fr;gap:12px}
+ .wm-side #workOverview{grid-template-columns:1fr 1fr}
+ .wm-tools .jd-choices button{width:auto;flex:1 1 140px}
+ .wm-tools .jd-duty{font-size:.9rem}
+}
+@media(max-width:650px){
+ #workSpace .work-hero{flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px}
+ #workSpace .work-hero>div:first-child{flex:1;min-width:120px}
+ #workSpace .work-hero h1{font-size:1.24rem}
+ #workCycle{font-size:.84rem}
+ #workSpace .wm-actions{gap:5px}
+ #workSpace .wm-actions button{padding:6px 10px;font-size:.83rem}
+ #workMonth #wmDays .wm-cell{min-height:clamp(61px,8.6svh,78px);border-radius:13px;gap:1px}
+ #wmDays,.agenda-days{padding:0 6px;gap:4px}
+ .wm-top{padding:12px 10px 7px}
+ .wm-top h2{font-size:1.14rem}
+ .wm-top small{font-size:.77rem}
+ .wm-top>div+div{gap:4px}
+ #workPrev,#workNext{min-width:35px;min-height:38px}
+ #workNow{padding:6px 10px;min-height:38px}
+ .wm-numbers{display:grid;gap:0;line-height:1.2}
+ .wm-numbers b{font-size:1.18rem}
+ .wm-numbers small,.wm-base{font-size:.76rem}
+ .wm-kind,.wm-name{font-size:clamp(.74rem,3.15vw,.88rem)}
+ .wm-time{display:none}
+ #wmStats{gap:5px;padding:10px 7px}
+ .wm-stat small{font-size:.78rem}
+ .wm-stat b{font-size:1rem}
+ .wm-stat{padding:6px 4px;border-radius:12px}
+ #calendarSpace .controls{padding:4px 8px;flex-wrap:wrap}
+ #calendarSpace .segmented button,#officialSettings{padding:5px 8px;font-size:.82rem}
+ #calendarSpace:has(.agenda-list) .pick-month h2{font-size:.99rem}
+ #sheetInfo .detail-grid{grid-template-columns:1fr}
+ .wm-side .work-tile{padding:12px}
+ .wm-tools .jd-duty{font-size:.77rem}
+}
+@media(max-width:365px){.wm-side #workOverview{grid-template-columns:1fr}.wm-top{flex-wrap:wrap}.wm-name{font-size:.69rem}.wm-tools .jd-duty{font-size:.69rem}.wm-actions{width:100%}.wm-actions button{flex:1}}
+/* The four landscapes share a local asset, with the center seam outside each crop. */
+#climateSpace{background:none;max-width:940px;margin:auto}
+#climateSpace .extra-head{padding:5px 2px 14px;gap:10px;flex-wrap:wrap}
+[data-photo=night]{--photo:100% 0%}
+[data-photo=mist]{--photo:0% 100%}
+[data-photo=rain]{--photo:100% 100%}
+[data-photo=sand]{--photo:0% 0%}
+#climateSpace .season-hero,#climateSpace .season-cards button[data-photo]{
+ isolation:isolate;position:relative;overflow:hidden;background:#15263b;border-radius:26px;color:white;
+ border:1px solid #aac8f755;box-shadow:0 14px 32px #0002,inset 0 1px 1px #fff5
+}
+#climateSpace [data-photo]:before{content:'';position:absolute;inset:0;z-index:-1;
+ background:linear-gradient(180deg,#030c2366,transparent 45%,#060d20c9),url("seasons.webp") var(--photo)/202% 202% no-repeat}
+.season-hero{text-align:center;display:grid;justify-items:center;gap:10px;padding:18px;touch-action:pan-y pinch-zoom;scroll-margin-top:80px}
+.season-nav{width:100%;justify-content:space-between}
+#climateSpace .season-hero button{color:white;background:linear-gradient(135deg,#ffffff2b,#ffffff0a),#0c1b3259;
+ backdrop-filter:blur(16px);border:1px solid #e1eeff64;border-radius:30px;box-shadow:inset 0 1px 2px #fff3}
+.season-dial{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;width:min(66vw,264px);aspect-ratio:1;line-height:1.25;text-shadow:0 2px 10px #051020aa;background:radial-gradient(circle,#0b183863,transparent 69%)}
+.season-dial strong{font-size:clamp(3rem,14vw,4.8rem);font-weight:650}
+.season-dial b{font-size:1.38rem}
+.season-dial small{font-size:1rem}
+.season-dial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);overflow:visible;fill:none;stroke:#fff4;stroke-width:1.6}
+.season-dial .arc{stroke-dasharray:var(--progress) 100;stroke:#ffdf9b;stroke-width:2.6;stroke-linecap:round;filter:drop-shadow(0 0 5px #ffb652)}
+.season-dial .ticks{stroke-dasharray:.1 .9;stroke:#fffe;stroke-width:3}
+.season-stats{width:min(100%,500px);border-radius:21px;box-shadow:inset 0 1px 1px #fff4;background:#0a17358c;backdrop-filter:blur(18px);padding:6px}
+.season-stats .wm-stat{background:none;border:none;color:white}
+.season-stats .wm-stat b{color:#fff}
+.season-span{font-weight:650;text-shadow:0 1px 6px #0009}
+.season-up{padding:10px 18px}
+.season-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:10px}
+#climateSpace .season-cards button[data-photo]{display:flex;min-height:124px;text-align:right;justify-content:flex-end;align-items:flex-start;flex-direction:column;gap:4px;padding:15px;text-shadow:0 1px 3px #000}
+#climateSpace .season-cards button[aria-pressed=true]{border:2px solid #fdd589;box-shadow:0 0 16px #ffc45c38}
+.season-cards button b{font-size:1.3rem}
+.season-cards button small{font-size:.92rem}
+.season-cards progress{width:100%;height:6px;accent-color:#ffde9e}
+@keyframes arc-grow{from{stroke-dasharray:0 100}}
+@media(prefers-reduced-motion:no-preference){.season-dial .arc{animation:arc-grow .8s var(--jd-ease)}}
+@media(min-width:800px){.season-hero{padding:24px;min-height:480px;align-content:space-between}.season-hero:before{background-size:100% 100%,202% auto!important}}
+#wmWeeks{margin:0 14px 12px;border-top:1px solid var(--line);padding-top:8px}
+#wmWeeks summary{cursor:pointer;padding-block:5px;color:var(--accent);font-weight:600}
+#workMonth #wmWeeks button{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:start;gap:6px;flex-wrap:wrap;margin-block:7px;padding:10px 12px;border-radius:14px;background:var(--film);border-color:var(--line);box-shadow:none}
+#wmWeeks small{font-size:.88rem;color:var(--muted)}
+.wm-side:has(.jd-studio) .jd-step,.wm-tools .jd-stack .jd-row{min-width:0}
+@media(min-width:951px){.wm-tools .jd-week .jd-duty{font-size:.73rem}.wm-tools .jd-studio .jd-choices button{flex:auto}.wm-tools .jd-studio{padding:0}.wm-tools .jd-stack .jd-row{grid-template-columns:1fr}}

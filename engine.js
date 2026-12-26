@@ -1,0 +1,54 @@
+'use strict';
+const Money=(()=>{
+const groups=['salaries','allowances','deductions','revenues','loans','claims','payments'];
+const fresh=()=>({version:2,...Object.fromEntries(groups.map(k=>[k,[]])),confirmed:{},receipts:{},limits:{low:30,high:50}});
+const n=x=>Number.isFinite(Number(x))?Number(x):0;
+const idx=m=>+m.slice(0,4)*12 + +m.slice(5,7)-1;
+const key=i=>Math.floor(i/12)+'-'+String(i%12+1).padStart(2,'0');
+const plus=(m,v)=>key(idx(m)+v),ym=x=>(x||'').slice(0,7);
+function due(m,day,rule='none'){const [y,mm]=m.split('-').map(Number),dt=new Date(Date.UTC(y,mm-1,Math.min(Math.max(1,n(day)||1),new Date(Date.UTC(y,mm,0)).getUTCDate()))),w=dt.getUTCDay();if([5,6].includes(w)&&rule!=='none'){let delta=rule==='previous'?-(w-4):rule==='next'?7-w:w===5?-1:1;dt.setUTCDate(dt.getUTCDate()+delta)}return dt.toISOString().slice(0,10)}
+function applies(r,m){const start=ym(r.start),end=ym(r.end);return (!start||m>=start)&&(!end||m<=end)&&(!r.months||idx(m)-idx(start)<n(r.months))&&r.status!=='pending'&&r.status!=='paused'&&!(r.pauses||[]).some(p=>m>=ym(p.start)&&(!p.end||m<=ym(p.end)))&&(!start||r.frequency!=='once'||m===start)&&(!start||r.frequency!=='annual'||m.slice(5)===start.slice(5))}
+function validate(x){
+ if(x?.goals!=null&&(!Array.isArray(x.goals)||x.goals.some(g=>!g||typeof g.label!=='string'||!g.label.trim()||g.label.length>60||!Number.isFinite(g.target)||g.target<=0||g.target>999999999||!Number.isFinite(g.plan)||g.plan<0||g.plan>999999999||!Number.isInteger(g.shape)||g.shape<0||g.shape>6)||new Set(x.goals.map(g=>g.label)).size!==x.goals.length))throw Error('أهداف ادخار غير صالحة');
+
+ if(x?.walletTemplates!=null&&(!Array.isArray(x.walletTemplates)||x.walletTemplates.some(t=>!t||typeof t.name!=='string'||t.name.length>45||!Array.isArray(t.rows)||t.rows.some(r=>!r||r.kind!=='ميزانية'||typeof r.label!=='string'||r.label.length>60||!Number.isFinite(r.amount)||r.amount<=0||r.amount>999999999))))throw Error('نموذج الميزانية غير صالح');
+
+ if(x?.budget!=null&&(!x.budget||typeof x.budget!=='object'||Array.isArray(x.budget)||Object.entries(x.budget).some(([m,rows])=>!/^\d{4}-(0[1-9]|1[012])$/.test(m)||!Array.isArray(rows)||rows.some(r=>!r||typeof r.label!=='string'||r.label.length>60||!['ميزانية','ادخار','مصروف'].includes(r.kind)||!(Number.isFinite(r.amount)&&r.amount>0&&r.amount<=999999999)))))throw Error('بيانات الميزانية غير صالحة');
+if(!x||x.version!==2||!groups.every(k=>Array.isArray(x[k])&&x[k].every(v=>v&&typeof v==='object'&&typeof v.id==='string'))||groups.some(k=>new Set(x[k].map(a=>a.id)).size!==x[k].length))throw Error('بيانات مالية غير صالحة');for(const k of groups)for(const row of x[k]){
+ for(const prop of ['phases','irregular','raises','pauses'])if(row[prop]!=null&&(!Array.isArray(row[prop])||row[prop].some(p=>!p||typeof p!=='object')))throw Error('تعذر قراءة مراحل البند المالي');
+ for(const prop of ['date','start','end','raiseDate','expectedDate','month'])if(row[prop]&&!/^\d{4}-(0[1-9]|1[0-2])(?:-(0[1-9]|[12]\d|3[01]))?$/.test(row[prop]))throw Error('تاريخ مالي غير صالح');
+ }
+ if(x.confirmed!=null&&(typeof x.confirmed!=='object'||Array.isArray(x.confirmed)))throw Error('سجل التأكيد غير صالح');
+ return {...fresh(),...x,limits:{...fresh().limits,...x.limits},confirmed:x.confirmed||{}}}
+function migrate(v){if(!v)return fresh();if(v.version===2)return validate(v);if(v.version!==1||!Array.isArray(v.loans))throw Error('تعذر قراءة النسخة المالية');let d=fresh();const base='base',start=v.start;d.salaries.push({id:base,name:'الراتب الأساسي',basic:n(v.basic),start,annualRaise:n(v.raise),raiseMonth:v.raiseMonth||1,day:v.salaryDay||27,weekend:'split',legacyRate:n(v.retirementRate),legacyOther:n(v.otherDeduction)});
+ for(const k of ['allowances','deductions','loans','claims'])d[k]=(v[k]||[]).map((o,i)=>({...o,id:k+'-'+i,salaryId:base,mode:o.percent?'mixed':'fixed',...(k==='claims'?{date:o.date||start+'-01'}:{}),...(k==='loans'?{phases:(o.phases||[]).map(p=>({...p}))}:{})}));
+ if(n(v.support))d.revenues.push({id:'support',name:'الدعم السكني',amount:n(v.support),day:v.supportDay||24,weekend:'split',included:true});
+ for(const [k,on] of Object.entries(v.confirmed||{})){if(!on)continue;const loan=k.match(/^loan-(\d+)-(\d{4}-\d{2})$/),salary=k.match(/^salary-(\d{4}-\d{2})$/);if(salary)d.confirmed[base+'@'+salary[1]]=true;if(loan&&d.loans[+loan[1]]){const l=d.loans[+loan[1]],value=installment(l,loan[2]).value;d.payments.push({id:'migrated-'+k,loanId:l.id,month:loan[2],date:due(loan[2],l.day),amount:value,kind:'installment'})}}
+ return d}
+function baseAt(s,m){if(!applies(s,m))return 0;let start=ym(s.start)||m;let first=s.raiseDate?ym(s.raiseDate):start.slice(0,4)+'-'+String(s.raiseMonth||1).padStart(2,'0');if(!s.raiseDate&&first<=start)first=plus(first,12);const times=first<=m?Math.floor((idx(m)-idx(first))/12)+1:0;return n(s.basic)+times*n(s.annualRaise)+(s.raises||[]).filter(r=>ym(r.date)<=m).reduce((a,r)=>a+n(r.amount),0)}
+function installment(l,m){if(!applies(l,m))return {value:0};const pos=idx(m)-idx(ym(l.start)||m);if(l.count&&pos>=n(l.count))return {value:0};let value=n(l.amount),phase=null,next=null,cursor=ym(l.start)||m;const phases=(l.phases||[]).map((p,i)=>{const start=ym(p.start)||cursor,end=ym(p.end)||plus(start,Math.max(1,n(p.count))-1);cursor=plus(end,1);return {...p,start,end,num:i+1,count:idx(end)-idx(start)+1}});if(phases.length){phase=phases.filter(p=>p.start<=m&&m<=p.end).at(-1);next=phases.find(p=>p.start>m);value=phase?n(phase.amount):0}const extra=(l.irregular||[]).filter(e=>ym(e.date)===m);return {value:value+extra.reduce((a,r)=>a+n(r.amount),0),regular:value,extra,phase,next,phases}}
+function month(d,m){const sum=a=>a.reduce((s,r)=>s+r.value,0),total=(a)=>a.reduce((s,v)=>s+v,0);
+ const salaries=d.salaries.filter(s=>applies(s,m)).map(s=>({...s,value:baseAt(s,m)})),basic=sum(salaries);
+ function val(r,at,seen=new Set()){if(!applies(r,at)||seen.has(r.id))return 0;seen.add(r.id);const s=d.salaries.find(s=>s.id===r.salaryId)||d.salaries[0],b=s?baseAt(s,at):0;if(r.mode==='fixed'||!r.mode)return n(r.amount);if(r.mode==='reference')return n(r.percent)*n(r.reference)/100;if(r.mode==='item'){const ref=d.allowances.find(v=>v.id===r.refId);return ref?val(ref,at,seen)*n(r.percent)/100:0}return n(r.percent)*b/100+(r.mode==='mixed'?n(r.amount):0)}
+ const allowances=d.allowances.filter(r=>applies(r,m)).map(r=>({...r,value:val(r,m)}));
+ const deductions=d.deductions.filter(r=>applies(r,m)).map(r=>{let value=val(r,m),used=n(r.alreadyDeducted);if(n(r.cap)>0){for(let i=idx(ym(r.start)||m);i<idx(m)&&used<n(r.cap);i++)used+=val(r,key(i));value=Math.min(value,Math.max(0,n(r.cap)-used))}return {...r,value,used,remainingCap:n(r.cap)?Math.max(0,n(r.cap)-used-value):null}});
+ const legacy=total(salaries.map(s=>n(s.legacyOther)+(s.value-n(s.basic))*n(s.legacyRate)/100));
+ const gross=basic+sum(allowances),net=gross-sum(deductions)-legacy,revenues=d.revenues.filter(r=>applies(r,m)).map(r=>({...r,value:n(r.amount)})),support=sum(revenues.filter(r=>r.included!==false));
+ const loans=d.loans.map(l=>{const schedule=installment(l,m),pp=d.payments.filter(p=>p.loanId===l.id&&ym(p.date)<=m);const paid=n(l.paidAmount)+total(pp.map(p=>n(p.amount))),cnt=n(l.paidCount)+new Set(pp.filter(p=>p.kind==='installment').map(p=>p.month||ym(p.date))).size;
+ const limit=n(l.total)||null;
+ const earlier=n(l.paidAmount)+total(pp.filter(p=>ym(p.date)<m).map(p=>n(p.amount)));
+ if(limit!==null&&earlier>=limit){schedule.value=0;schedule.regular=0;schedule.extra=[]}
+ const prepaid=limit!==null&&paid>=limit,alreadyAccounted=Math.min(schedule.value,sum(deductions.filter(q=>q.loanId===l.id)));return {...l,...schedule,paid,cnt,remaining:limit===null?(l.balance==null?null:Math.max(0,n(l.balance)-total(pp.map(p=>n(p.amount))))):Math.max(0,limit-paid),progress:limit?Math.min(100,100*paid/limit):null,additional:Math.max(0,schedule.value-alreadyAccounted),prepaid,confirmed:pp.some(p=>p.kind==='installment'&&p.month===m)}});
+ const bank=sum(loans.filter(l=>l.bankRatio)),personal=sum(loans.filter(l=>!l.bankRatio)),commitments=bank+personal,additional=total(loans.map(l=>l.additional)),income=net+support,ratio=(a,b)=>b>0?100*a/b:null;
+ const shares=(f)=>loans.filter(l=>l.bankRatio).reduce((o,l)=>{const k=l[f]||'أخرى';o[k]=(o[k]||0)+l.value;return o},Object.create(null));
+ return {m,basic,gross,net,legacy,allowances,deductions,salaries,revenues,support,loans,bank,personal,commitments,additional,income,remainingSalary:net-additional,remainingIncome:income-additional,bankRatio:ratio(bank,net),withSupport:ratio(bank,income),totalRatio:ratio(commitments,net),personalRatio:ratio(personal,net),byBank:shares('bank'),byType:shares('type'),claims:d.claims.filter(r=>ym(r.date)===m||ym(r.expectedDate)===m)}}
+function receivedAmount(d,r,m,scheduled){const snapshot=d.receipts?.[r.id+'@'+m];return snapshot&&Number.isFinite(snapshot.amount)?snapshot.amount:scheduled}
+function events(d,target){const result=[];for(let offset=-1;offset<=1;offset++){const m=plus(target,offset),s=month(d,m);function add(r,kind,date,value){if(ym(date)!==target)return;result.push({id:r.id+'@'+date+'@'+kind,title:r.name||r.type||kind,name:r.name||kind,kind,date,start:date,end:date,type:'personal',repeat:'none',finance:true,value:['راتب','إيراد'].includes(kind)?receivedAmount(d,r,m,value):value,notes:kind,confirmed:!!d.confirmed[r.id+'@'+m]||!!r.received})}
+ for(const r of s.salaries){const related=x=>(x.salaryId||d.salaries[0]?.id)===r.id, amount=r.value+s.allowances.filter(related).reduce((a,x)=>a+x.value,0)-s.deductions.filter(related).reduce((a,x)=>a+x.value,0)-n(r.legacyOther)-(r.value-n(r.basic))*n(r.legacyRate)/100; add(r,'راتب',due(m,r.day,r.weekend),amount)}for(const r of s.revenues)add(r,'إيراد',due(m,r.day,r.weekend),r.value);for(const r of s.loans){if(r.regular>0)add({...r,received:r.confirmed},r.bankRatio?'قسط بنكي':'فاتورة',due(m,r.day),r.regular);for(const e of r.extra||[])add(r,'دفعة خاصة',e.date,n(e.amount))}
+ for(const r of s.claims){const date=r.expectedDate||r.date;if(ym(date)===m)add(r,'مستحق',date,n(r.amount))}
+ for(const r of d.deductions){if(ym(r.start)===m)add(r,'بداية حسم',r.start.length===7?r.start+'-01':r.start,0);if(ym(r.end)===m)add(r,'نهاية حسم',r.end.length===7?due(m,31):r.end,0)}
+ for(const r of s.allowances)if(r.day)add(r,'بدل',due(m,r.day),r.value);
+ for(const r of s.salaries){for(const q of r.raises||[])if(ym(q.date)===m)add({...r,name:'زيادة '+r.name},'زيادة',q.date,n(q.amount));if(n(r.annualRaise)&&((r.raiseDate&&m>=ym(r.raiseDate)&&m.slice(5)===r.raiseDate.slice(5,7))||(!r.raiseDate&&idx(m)>idx(ym(r.start)||m)&&+m.slice(5)===+(r.raiseMonth||1))))add({...r,name:'العلاوة السنوية'},'علاوة',due(m,r.raiseDate?.slice(8,10)||1),n(r.annualRaise))}}
+ return result.sort((a,b)=>a.date.localeCompare(b.date))}
+return {fresh,migrate,validate,month,events,receivedAmount,idx,key,plus,due,n,groups,installment};
+})();globalThis.JDMoney=Money;

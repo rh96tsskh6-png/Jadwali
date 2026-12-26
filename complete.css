@@ -1,0 +1,166 @@
+html{background:#101113!important}
+html[data-palette] body{background:radial-gradient(ellipse 90% 50% at 10% 0,#242528,transparent),#101113!important;--ice:#f7f7f8;--pearl:#dbdce0;--deep:#101113;--mist:#343537;--haze:#252629;--muted:#c7c9cd;--text:#f7f8fa}
+html body #dock button[data-space] span:last-child{font-size:clamp(9px,2.75vw,12px)!important}
+html body #workSpace #workMonth,html body #settingsSpace details.setting-section,html body #calendarSpace .calendar{background:linear-gradient(145deg,#ffffff0d,#ffffff03),#141517!important}
+#tryBar{margin:8px 10px;padding:9px;background:#fff1;border-radius:16px}
+#tryBar strong{font-size:.85rem}
+#tryBar div{display:flex;gap:5px;margin-top:6px}
+#tryBar button{font-size:.8rem;min-height:36px;flex:1 1 auto;padding:4px}
+#workMonth.trying .rangeTools,#workMonth.trying #wmWeeks{display:none}
+html body #workSpace #workMonth #wmDays .wm-cell[aria-current=date]{outline:1px solid white!important;outline-offset:1px}
+#shiftDialog{background:#18191c;border:1px solid #ffffff39;border-radius:24px;max-height:90dvh;overflow:auto}
+#shiftDialog :is(input,select){background-color:#101113;color:#fff}
+#shiftForm .form-actions{display:flex;flex-wrap:wrap}
+#shiftForm .form-actions button{flex:1 1 auto}
+#shiftForm #trialStart{order:-1;flex-basis:100%}
+html body :is(#eventsSpace,#financeSpace):not(.expanded)>:not(.jd-compact){display:none!important}
+.jd-compact iframe{border:none;width:100%;display:block;min-height:390px}
+.expanded>.jd-compact iframe{display:none}
+.jd-compact>button{display:block;margin:4px auto 16px;border-radius:22px;font-size:.9rem}
+html body #dock button[aria-current=page]{background:#fff2!important}
+html body #wmDays .jd-marker{background:#8884;padding:1px 4px;border-radius:12px;max-width:100%;color:inherit!important}
+html[data-palette] body #workMonth #wmDays .wm-cell[data-new-month]{border-color:#ffffff20!important}
+html[data-palette] body #workSpace #workMonth #wmDays .wm-cell:is([data-tone=work],[data-tone=rest]){background:linear-gradient(140deg,#ffffff10,transparent),var(--paint)!important;color:var(--ink)!important;transition:background-color .16s,color .16s,transform .16s}
+html[data-palette] body #workSpace #workMonth #wmDays .wm-cell:is([data-tone=work],[data-tone=rest]) *{color:var(--ink)!important}
+#wmDays [data-tone=work]{--paint:var(--wm-work);--ink:var(--work-ink)}
+#wmDays [data-tone=rest]{--paint:var(--wm-rest);--ink:var(--rest-ink)}
+.jd-colors{display:flex;gap:8px;margin:8px 10px}
+.jd-colors label{flex:1;position:relative;display:grid;place-items:center;min-height:42px;border-radius:16px;border:1px solid #ffffff36;font-weight:600;overflow:hidden;cursor:pointer}
+.jd-colors input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.jd-colors label:focus-within{outline:2px solid white}
+.jd-colors label:active{transform:scale(.96)}
+html body #workSpace #workMonth.trying .rangeTools{display:none!important}
+html body #dock,html body .work-hero,html body #wmFrame,html body #wmDays{background-color:transparent}
+html body #dock,html body .work-hero,html body #workMonth .wm-top,html body .rangeTools,html body #workMonth .wm-cell:not([data-tone=work],[data-tone=rest]),html body>header{filter:grayscale(1)}
+.jd-colors[hidden]{display:none!important}
+html body #dock [data-space=climate],html body #workSpace .work-hero>div:first-child,html body #workSpace .jd-edit,html body #workSpace .v3-orbit,html body #workSpace .lookBox[hidden],html body #workSpace .workMore .rangeTools .jd-edit{display:none!important}
+html body nav#dock{grid-template-columns:repeat(7,minmax(0,1fr))!important}
+html body #workSpace .wm-layout{display:flex;flex-direction:column;gap:10px}
+html[data-palette] body #workSpace .work-hero{padding:4px 0 10px}
+#workSpace .wm-actions,.skyTabs{width:100%;display:grid!important;grid-template-columns:1fr 1fr;gap:5px;padding:4px;background:#ffffff09;border:1px solid #fff2;border-radius:24px}
+html body #workSpace .wm-actions button,html body .skyTabs button,.vacHead button{background:linear-gradient(165deg,#fff2,#fff0),#ffffff07!important;color:#f6f6f7!important;border-radius:22px!important;min-height:41px;font-size:.92rem!important;border:1px solid #ffffff20!important;box-shadow:inset 0 1px #fff2!important}
+html body .skyTabs button[aria-pressed=true],html body #workSpace .wm-actions button[aria-expanded=true]{background:#e3e5e7!important;color:#151617!important}
+.vacBox,.workMore,.skyPrefs,.lookBox{border:1px solid #ffffff20;background:linear-gradient(140deg,#fff1,#ffffff04),#161719;border-radius:21px;padding:13px;color:white}
+.vacHead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.vacHead>div{display:grid;gap:3px}
+html body #vacLeft{font-size:1rem!important;padding:0!important;min-height:30px;background:none!important;color:#dedfe3!important;box-shadow:none!important;border:none!important;text-align:start}
+.vacBox details{margin-top:9px!important;font-size:.84rem}
+.vacBox summary,.workMore summary,.skyPrefs summary{cursor:pointer}
+.skyHead{margin-bottom:10px}.skyPrefs,.lookBox{margin:8px 0 12px}.skyBody{display:grid;gap:8px;padding-top:10px}
+.skyBody select,.skyBody input{width:100%;min-height:40px}
+.lookBox .jd-colors,.lookBox .jd-presets{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:0 0 10px}
+.lookBox .jd-presets{grid-template-columns:repeat(5,1fr)}
+.lookBox .jd-presets button{padding:4px 0;font-size:.76rem;min-height:36px}
+.lookBox .jd-presets [aria-pressed=true]{color:black!important;background:#eee!important}
+.lookBox .jd-colors label{background-image:linear-gradient(145deg,#fff3,transparent 55%,#fff1)!important;box-shadow:inset 0 1px #fff5}
+#wmDays [data-tone=leave]{--paint:var(--wm-leave)}
+#wmDays [data-tone=special]{--paint:var(--wm-special)}
+#wmDays [data-tone=empty]{--paint:#484a4e}
+html[data-palette] body #workSpace #workMonth #wmDays .wm-cell[data-tone]:not(.markedDay){
+ filter:none!important;background:linear-gradient(145deg,#ffffff1d,transparent 46%,#ffffff06),color-mix(in srgb,var(--paint,#60656e) 34%,#111318bb)!important;backdrop-filter:blur(12px);border:1px solid color-mix(in srgb,var(--paint,#bbb) 50%,#ffffff22)!important;box-shadow:inset 0 1px #ffffff32,inset 0 -1px #0002!important;color:white!important}
+html[data-palette] body #workSpace #workMonth #wmDays .wm-cell[data-tone]:not(.markedDay) *{color:white!important}
+html[data-palette] body #workSpace #workMonth #wmDays .wm-cell[data-tone].monthStart:not(.markedDay){outline:1px solid #ffffffad!important;outline-offset:1px;overflow:visible}
+html[data-palette] body #workSpace #workMonth #wmDays .monthStart[data-tone]:not(.markedDay) .jd-marker{background:#f4f4f5!important;color:#101114!important;border-radius:10px;font-size:10px;line-height:1.5;padding:0 4px}
+html body #workSpace #workMonth #wmDays .wm-cell[aria-current=date]{outline:2px solid white!important}
+html body :is(#weatherSpace,#climateSpace)[data-finish] > :not(.skyHead):is(section,details,.panel,.season-hero,.extra-head){border-radius:22px!important;background-color:#ffffff0d!important;backdrop-filter:blur(14px);border:1px solid #ffffff26!important}
+html body :is(#weatherSpace,#climateSpace)[data-finish=matte] > :not(.skyHead):is(section,details,.panel,.season-hero,.extra-head){background:#222326!important;border-radius:15px!important;backdrop-filter:none}
+html body :is(#weatherSpace,#climateSpace)[data-finish=plain] > :not(.skyHead):is(section,details,.panel,.season-hero,.extra-head){background:#131416!important;box-shadow:none!important;border-radius:4px!important}
+[data-density=small]>:not(.skyHead){font-size:85%;zoom:.92}
+[data-density=big]>:not(.skyHead){font-size:110%;zoom:1.06}
+#weatherSpace[data-mapview=no] .skyMap,#climateSpace[data-seasons=no] .season-cards{display:none!important}
+html body #workSpace .wm-layout{align-items:stretch!important}
+html body #workSpace .wm-layout>*{width:100%;box-sizing:border-box}
+html body #workSpace #workMonth #wmDays .wm-cell[data-tone]:not(.markedDay){background:linear-gradient(145deg,#ffffff24,transparent 48%,#ffffff05),color-mix(in srgb,var(--paint,#60656e) 32%,#151619)!important}
+html body #workSpace #workMonth #wmDays .wm-cell .wm-kind{line-height:1.3}
+html body #workSpace .vacBox{padding:11px 14px}
+html body #workSpace .vacBox details:not([open]){border:none!important;box-shadow:none!important;background:transparent!important;padding:0!important}
+html body #workSpace .wm-layout{padding-bottom:80px}
+html body #climateSpace>:not(.skyHead,.simpleSeason){display:none!important}
+html body #climateSpace .simpleSeason{display:block!important;min-height:0!important;isolation:isolate;padding:0!important;background:linear-gradient(140deg,#37393d,#191a1e 72%)!important;box-shadow:inset 0 1px #ffffff25!important;color:#fafafa!important}
+html body #climateSpace .simpleSeason::before,html body #climateSpace .simpleSeason::after{display:none!important}
+.simpleSeason .basicSeason{padding:25px 20px 20px;text-align:start}
+.simpleSeason .basicSeason h2{font-size:2rem;margin:.25em 0}
+.simpleSeason .basicSeason p,.simpleSeason .basicSeason small,.nextSeason span{color:#d1d3d8;font-size:.92rem;margin:0}
+.simpleSeason progress{width:100%;display:block;accent-color:white;height:6px;margin:28px 0 10px;border:none;border-radius:9px;overflow:hidden;appearance:none}
+.simpleSeason progress::-webkit-progress-bar{background:#ffffff21}
+.simpleSeason progress::-webkit-progress-value{background:#fafafa;border-radius:9px}
+.seasonLine,.nextSeason,.skyRow,.wxPlace,.wxSwitch{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.seasonLine{font-size:.89rem}.nextSeason{border-top:1px solid #fff2;padding:18px 20px}
+#weatherSpace .jd-local{border:0!important;background:none!important;box-shadow:none!important;padding:10px!important}
+#weatherSpace [hidden]{display:none!important}
+.wxPlace{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+.wxPlace select{width:100%;min-width:0;background:#222428;color:white;border:1px solid #fff3;border-radius:15px;font-size:.9rem}
+html body #weatherSpace .wxPlace button{min-height:41px;border-radius:16px;font-size:.87rem;background:#e6e7eb!important;color:#18191c!important}
+html body #weatherSpace .wxPlace button:last-child{grid-column:1/-1;color:#d5d6da!important;background:none!important;box-shadow:none!important;min-height:30px;border:0}
+.wxMessage{font-size:.84rem;text-align:center;color:#dcdee2;line-height:1.6;margin:5px 0 10px}
+.wxMessage:empty{display:none}
+.skyNow{background:radial-gradient(ellipse at 18% 12%,#53575e7d,transparent 65%),linear-gradient(145deg,#303237,#17181c);border-radius:23px;padding:18px;border:1px solid #ffffff25;box-shadow:inset 0 1px #ffffff20;color:#fafafa}
+.wxEmpty{text-align:center}.wxEmpty h2{margin:8px 0}.wxEmpty p{font-size:.91rem;color:#ddd;margin:7px 0 16px}
+html body #weatherSpace .wxEmpty button{border-radius:22px;background:#ffffff10!important;border:1px solid #fff3;color:#fff;font-size:.85rem}
+.skyIcon{display:inline-flex;width:32px;height:32px;color:#eee;vertical-align:middle}
+.skyIcon svg{width:100%;height:100%}.skyNow .skyIcon{width:96px;height:92px;filter:drop-shadow(0 5px 12px #ffffff30)}
+.skyRow strong{display:block;font-size:3.5rem;line-height:1.18;margin:3px 0;direction:ltr;text-align:right}
+.skyRow small,.skyRow span{font-size:.96rem}
+.skyFacts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:15px;padding-top:11px;border-top:1px solid #fff2;text-align:center}
+.skyFacts small,.wxDetails small,.wxHours small,.wxList small{color:#d2d4da;font-size:.78rem}
+.skyFacts b,.wxDetails b{display:block;margin-top:4px}
+.wxSwitch{margin:13px 0;padding:4px;border-radius:22px;background:#ffffff0c;border:1px solid #fff1}
+html body #weatherSpace .wxSwitch button{flex:1;font-size:.9rem;background:transparent!important;box-shadow:none!important;border:none;min-height:38px;border-radius:22px;padding:3px;color:#eee!important}
+html body #weatherSpace .wxSwitch [aria-pressed=true]{background:#e6e7ea!important;color:#18191a!important}
+.wxHours{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:6px;scrollbar-width:thin;padding-bottom:8px}
+.wxHours>div,.wxDetails>div{flex:0 0 74px;display:grid;justify-items:center;gap:6px;padding:12px 5px;border:1px solid #fff2;background:linear-gradient(150deg,#fff1,#fff0);border-radius:18px;scroll-snap-align:start}
+.wxDetails{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.wxList>div{display:grid;align-items:center;grid-template-columns:1fr 26px 1.2fr 1.3fr .6fr;gap:4px;font-size:.8rem;padding:9px 0;border-bottom:1px solid #fff2}
+.wxList bdi{direction:ltr;text-align:center}.wxList .skyIcon{width:25px}
+#weatherSpace .jd-local details{margin-top:10px;padding:10px 6px;font-size:.88rem;overflow-wrap:anywhere}
+#weatherSpace .jd-local summary{cursor:pointer}
+#weatherSpace[data-finish=plain] .skyNow{background:#171819;border-radius:8px}
+#weatherSpace[data-finish=matte] .skyNow{background:#27282a;box-shadow:none}
+html[data-palette] body #weatherSpace .jd-local .wxPlace button.wxRefresh{background:#e7e8eb!important;color:#151619!important;box-shadow:inset 0 1px #fff7!important;border:1px solid #fff2!important}
+html[data-palette] body #weatherSpace .jd-local .wxPlace button.wxRefresh:disabled{background:#393b40!important;color:#ccc!important}
+html body #climateSpace .season-hero.simpleSeason{display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-start!important}
+html body #climateSpace .simpleSeason :is(.basicSeason,.nextSeason){box-sizing:border-box;width:100%!important;max-width:none!important}
+html body #climateSpace .simpleSeason .basicSeason{text-align:right!important}
+html body #climateSpace .simpleSeason .seasonLine,html body #climateSpace .simpleSeason .nextSeason{display:flex!important;justify-content:space-between!important;gap:12px;flex-wrap:wrap}
+html body #climateSpace .simpleSeason .nextSeason strong{margin-inline-end:auto}
+html body #weatherSpace .wxHours>div{text-align:center}
+html body #calendarSpace :is(.quick-glance,aside,.legend-row,#monthStats,.agenda-list,#dailyCard),html body #calendarSpace #calendar .schedule-day :is(.schedule-chips,.other-duty,.skyDay,.schedule-chip,.schedule-hours,.schedule-chip-title){display:none!important}
+html body #calendarSpace #calendar .schedule-day::before,html body #calendarSpace #calendar .schedule-day::after,html body #calendarSpace #calendar .schedule-day *::before,html body #calendarSpace #calendar .schedule-day *::after{content:none!important;display:none!important}
+html body #calendarSpace .calendar{display:flex!important;flex-direction:column;grid-column:1/-1}
+html body #calendarSpace .calendar #focusDate{order:-100;display:grid;gap:10px;flex:none;background:radial-gradient(ellipse at 5% 10%,#ffffff13,transparent 65%),linear-gradient(140deg,#252629,#161719);border:1px solid #ffffff23;border-radius:21px;padding:13px 15px;margin:0 0 10px;color:white;box-shadow:inset 0 1px #ffffff14}
+#focusDate .focusRow,#focusDate .focusFoot{display:flex;justify-content:space-between;align-items:center;gap:8px}
+#focusDate .focusRow>div,#focusDate .focusLines{display:grid;gap:4px;min-width:0}
+#focusDate .focusRow strong{font-size:1.06rem}
+#focusDate small{font-size:.8rem;color:#c9cacf}
+html body #calendarSpace #focusDate button{display:grid;gap:2px;min-height:36px;padding:5px 10px;border:1px solid #ffffff20;border-radius:20px;box-shadow:none!important;background:#fff1!important;color:white!important;font-size:.8rem;flex-shrink:0}
+html body #calendarSpace #focusDate .focusTemp{background:none!important;border:none;padding:0;justify-items:end}
+#focusDate .focusTemp b{font-size:1.5rem;line-height:1.2}
+.focusFoot{border-top:1px solid #ffffff1a;padding-top:8px}
+#focusDate .focusLines span{font-size:.84rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-palette] body #calendarSpace .calendar #calendar .schedule-day:not(.markedDay){border:1px solid #ffffff14!important;background:linear-gradient(140deg,#ffffff10,#ffffff03)!important;box-shadow:none!important;color:white!important}
+html[data-palette] body #calendarSpace .calendar #calendar .schedule-day:not(.markedDay) :is(.schedule-number,.schedule-hijri){color:#f6f7f8!important}
+html body #calendarSpace #calendar .schedule-day .schedule-hijri{opacity:.68}
+html[data-palette] body #calendarSpace .calendar #calendar .schedule-day[aria-pressed=true]:not(.markedDay){background:#e8e9eb!important;outline:none!important}
+html[data-palette] body #calendarSpace .calendar #calendar .schedule-day[aria-pressed=true]:not(.markedDay) :is(.schedule-number,.schedule-hijri){color:#111216!important}
+html[data-palette] body #calendarSpace .calendar #calendar .schedule-day[aria-current=date]:not(.markedDay){border-color:white!important}
+html body main>.workspace-header{display:none!important}
+html body #calendarSpace #topActions{order:-95;display:flex;gap:6px;margin:0 0 9px;filter:grayscale(1)}
+html body #calendarSpace #topActions button{flex:1;min-height:37px;font-size:.9rem}
+html body #calendarSpace :is(.toolbar,.controls,.weekdays,.calendar-toolbar,.rangeTools){filter:grayscale(1)}
+html body #calendarSpace .focusTemp b{direction:ltr;unicode-bidi:isolate}
+html[data-palette] body{background:#09090a!important;isolation:isolate;--accent:#e5e5e7!important;--gold:#ddd!important;--scene:transparent!important}
+html[data-palette] body::before,html[data-palette] body::after{display:none!important;animation:none!important}
+#jadwaliSilk{position:fixed;inset:-12% -14%;width:128%;height:124%;z-index:-1;pointer-events:none;animation:silkDrift 46s ease-in-out infinite alternate;transform-origin:50% 45%}
+@keyframes silkDrift{0%{transform:translate3d(-4%,2%,0) rotate(-3deg) scale(1.03)}52%{transform:translate3d(1%,-2%,0) rotate(1deg) scale(1.09)}100%{transform:translate3d(4%,2%,0) rotate(3deg) scale(1.02)}}
+@media(prefers-reduced-motion:reduce){#jadwaliSilk{animation:none}}
+html[data-eco=true] #jadwaliSilk{animation:none}
+html[data-palette] body #workSpace #workMonth,html[data-palette] body #calendarSpace .calendar,html[data-palette] body #settingsSpace #settingGroups>details{background:linear-gradient(150deg,#ffffff0d,#ffffff02),#10101166!important;backdrop-filter:blur(9px)!important;-webkit-backdrop-filter:blur(9px)!important;border:1px solid #ffffff19!important;box-shadow:inset 0 1px #ffffff12!important}
+html[data-palette] body .top{background:#0b0b0c88!important;backdrop-filter:blur(15px);border-color:#ffffff16!important}
+html body #settingsSpace .retiredStyle,html body #settingsSpace [hidden],html body #settingsSpace>.widgetRow{display:none!important}
+html body #settingsSpace .settings-categories{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:4px;padding:4px;border-radius:24px;background:#ffffff09;border:1px solid #fff2;margin:0 0 20px;filter:grayscale(1)}
+html[data-palette] body #settingsSpace .settings-categories button{min-height:39px;font-size:.93rem;border:0!important;box-shadow:none!important;background:transparent!important;color:#d4d4d7!important}
+html[data-palette] body #settingsSpace .settings-categories button[aria-pressed=true]{background:#e7e7e9!important;color:#111!important;border-radius:21px}
+html body #settingsSpace #settingGroups>details>summary{padding:14px;min-height:48px;font-weight:600}
+html body #settingsSpace #settingGroups{filter:grayscale(1)}
+#silkWeeks,#silkLunar{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+#silkWeeks select,#silkLunar input{width:auto;accent-color:white}

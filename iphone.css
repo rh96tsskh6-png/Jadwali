@@ -1,0 +1,128 @@
+:root{--next-font:"Tajawal",system-ui,sans-serif;--next-heading:var(--next-font);--next-numbers:var(--next-font);-webkit-text-size-adjust:100%;font-synthesis:none}
+html body,html body.money-app{font-family:var(--section-face,var(--next-font))!important;line-height:1.55}
+html body :is(button,input,textarea,select,option,label,summary){font-family:inherit!important;letter-spacing:normal}
+html body :is(h1,h2,h3,.brand){font-family:var(--next-heading)!important;font-weight:700;line-height:1.42;letter-spacing:normal}
+html body :is(.schedule-number,.schedule-hijri,.wm-numbers,.day-number,.day-hijri,.money-value,.pay-front strong){font-family:var(--next-numbers)!important;font-variant-numeric:tabular-nums;letter-spacing:normal}
+html body :is(.schedule-number,.wm-numbers b,.day-number){font-weight:700;line-height:1.25}
+html body :is(.wm-numbers small,.schedule-hijri,.day-hijri){font-weight:400;line-height:1.35}
+@media(max-width:600px){
+ html body :is(input,textarea,select):not([type=range],[type=checkbox],[type=radio]){font-size:16px}
+ html body #dock button[data-space] span:last-child{font-size:clamp(10px,2.75vw,12px)!important;line-height:1.4;letter-spacing:normal;white-space:normal;text-wrap:balance}
+ html body #dock button[data-space]{min-height:55px;height:auto}
+ html body :is(.wm-top h2,#month){font-size:1.25rem;line-height:1.4}
+ html body :is(.weekdays span,.wm-name){font-size:clamp(11px,3vw,14px);font-weight:400}
+}
+
+/* iPhone 3.0.20 */
+[data-palette=tide]{--ice:#78f2db;--deep:#070f20;--mist:#17667c;--haze:#414d9b;--pearl:#a7caff}
+[data-palette=iris]{--ice:#dbc0ff;--deep:#140e25;--mist:#6c469a;--haze:#22578b;--pearl:#ffbae0}
+[data-palette=amber]{--ice:#ffdb99;--deep:#1a1413;--mist:#885736;--haze:#604653;--pearl:#ffd2bc}
+[data-palette=original]{--ice:var(--accent);--pearl:var(--muted);--mist:#525a6c;--deep:#111620}
+html[data-palette]:not([data-palette=original]){
+ --accent:var(--ice)!important;--suite-accent:var(--ice)!important;--on-accent:#081624!important;
+ --bg:var(--deep)!important;--text:#f4f8ff!important;--muted:#c0cee0!important;
+ --surface:#172136!important;--line:#e7f8ff29!important;--button:#e6f4ff0c!important;--panel:#152338!important;
+ color-scheme:dark;background:var(--deep)!important
+}
+html[data-palette]:not([data-palette=original]) body{
+ background:radial-gradient(ellipse 100% 56% at 97% -5%,color-mix(in srgb,var(--mist) 83%,transparent),transparent),radial-gradient(ellipse 90% 60% at -15% 65%,color-mix(in srgb,var(--haze) 65%,transparent),transparent),var(--deep)!important;
+ background-attachment:fixed!important;animation:none!important;color:var(--text)
+}
+html[data-palette]:not([data-palette=original]) body .top{background:transparent!important;box-shadow:none!important;border:0}
+html[data-palette] body .brand{color:var(--ice);font-weight:700}
+html[data-palette]:not([data-palette=original]) body :is(#workMonth,#calendarSpace .calendar,.wm-side details,#settingsSpace details.setting-section,.extra-head+.widgetRow,.detail-tile,#wmStats .wm-stat,.money-app section){
+ border:1px solid #e7f9ff29!important;
+ background:linear-gradient(145deg,#d3f1ff14,#cce3ff04 60%),#101b3059!important;
+ box-shadow:inset 0 1px 0 #fff2,0 12px 35px #030b161f!important;
+ border-radius:24px!important
+}
+html[data-palette] :is(#workMonth,#calendarSpace .calendar,#jdLook,#dock){-webkit-backdrop-filter:blur(var(--jd-frost,18px)) saturate(145%)!important;backdrop-filter:blur(var(--jd-frost,18px)) saturate(145%)!important}
+html[data-palette]:not([data-palette=original]) body button.primary{
+ background:linear-gradient(125deg,color-mix(in srgb,var(--ice) 75%,white),var(--ice))!important;border:1px solid #fffa!important;color:#081624!important;box-shadow:0 4px 18px #060f2226,inset 0 1px #fff6;border-radius:16px!important;font-weight:700
+}
+html[data-palette] body #workSpace .work-hero{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 3px 15px}
+#workSpace #workHeading{font-size:1.32rem;margin:0;overflow-wrap:anywhere}
+#workSpace #workCycle{font-size:.82rem;color:var(--muted);margin:2px 0}
+#workSpace .wm-actions{flex-shrink:0}
+#workSpace #configure{font-size:.81rem;padding:6px 11px}
+html body #workMonth .wm-top{padding:14px 12px 6px;display:flex;flex-wrap:wrap;gap:5px}
+#workSpace #wmTitle{font-size:clamp(15px,4.2vw,20px);font-weight:700;letter-spacing:0}
+#workSpace #wmHijri{font-size:12px;display:block}
+#wmPeriod,.jd-summary span{color:var(--ice);font-size:.8rem;font-weight:700}
+html body #workMonth .wm-top>div+div{gap:4px;margin-inline-start:auto}
+html body #workMonth .wm-top button{min-width:34px;min-height:36px;border-radius:14px;padding:0 7px;background:#f3fcff0b;border:1px solid #fff2}
+#workMonth #workNow{font-size:.82rem;color:var(--ice)}
+#workMonth #workPrev:disabled{opacity:.3;pointer-events:none}
+html body #workMonth .rangeTools{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:5px 9px 3px;padding:0;justify-content:flex-start}
+html body #workMonth .rangeTools button{display:inline-flex;align-items:center;gap:6px;min-height:34px;font-size:.8rem;padding:3px 12px;border:1px solid #f5ffff26;border-radius:20px}
+#workMonth .jd-edit svg{width:16px;height:16px;color:var(--ice)}
+#wmFrame{position:relative;isolation:isolate}
+#wmLines{position:absolute;width:100%;height:100%;inset:0;z-index:3;overflow:visible;pointer-events:none;fill:none;stroke:var(--ice);stroke-width:1.6;stroke-linecap:round;filter:drop-shadow(0 0 3px var(--ice))}
+html body #workMonth #wmDays{position:relative;gap:max(5px,var(--v3-gap,5px));padding:0 8px 6px;align-items:stretch}
+html body #workMonth #wmDays .wm-name{font-size:clamp(10px,2.9vw,13px);font-weight:400;color:var(--muted);padding:3px 0 0}
+html body #workMonth #wmDays .wm-name:first-child{color:var(--ice);font-weight:700}
+html[data-palette]:not([data-palette=original]) body #workMonth #wmDays .wm-cell:not(.markedDay),html[data-palette]:not([data-palette=original]) body #calendarSpace .calendar .schedule-day:not(.markedDay){
+ background:linear-gradient(152deg,#fff1,transparent 78%),color-mix(in srgb,var(--tone,#bcdcff) 11%,transparent)!important;
+ border:1px solid color-mix(in srgb,var(--tone,#bcdcff) 25%,transparent);
+ box-shadow:inset 0 1px 0 #fff2,0 3px 6px #0001
+}
+html body #workMonth #wmDays .wm-cell{min-height:70px;gap:0;padding:5px 0;overflow:hidden}
+html[data-v3density=compact] body #workMonth #wmDays .wm-cell{min-height:57px}
+html[data-v3density=rich] body #workMonth #wmDays .wm-cell{min-height:90px}
+html body #workMonth #wmDays .wm-numbers{display:flex;gap:1px;flex-direction:column;align-items:center}
+html body #workMonth #wmDays .wm-numbers b{font-size:1.15rem;line-height:1.12}
+html body #workMonth #wmDays .wm-numbers small{font-size:.76rem;color:var(--muted)}
+html body #workMonth #wmDays :is(.wm-kind,.wm-time,.wm-base){font-size:clamp(9px,2.55vw,12px);line-height:1.3;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+#wmDays .wm-kind:empty{display:none}
+#wmDays .wm-cell[data-weekend=true] .wm-numbers b{color:var(--pearl)}
+html[data-lunar=false] #workMonth #wmDays .wm-numbers small,html[data-lunar=false] #workMonth #wmHijri{display:none}
+#wmDays .jd-marker{font-weight:700;font-size:clamp(8px,2.3vw,11px);line-height:1.35;color:var(--ice)}
+html[data-palette] body #workMonth #wmDays .wm-cell[data-new-month]{border-color:var(--ice)!important}
+html[data-palette] body #workMonth #wmDays .wm-cell[data-official]{border-bottom:3px solid var(--jd-holiday,#8cb5ff)!important}
+html[data-palette]:not([data-palette=original]) body #workSpace #workMonth #wmDays .wm-cell[aria-current=date],html[data-palette]:not([data-palette=original]) body #calendarSpace .calendar .schedule-day[aria-current=date]{
+ background:linear-gradient(145deg,#fff7,var(--ice) 65%),var(--ice)!important;color:#082233!important;
+ box-shadow:0 3px 14px color-mix(in srgb,var(--ice) 28%,transparent),inset 0 1px #fff!important;outline:none
+}
+html[data-palette]:not([data-palette=original]) body #workSpace #wmDays .wm-cell[aria-current=date] *,html[data-palette]:not([data-palette=original]) body #calendarSpace .calendar .schedule-day[aria-current=date] :is(.schedule-number,.schedule-hijri){color:#082233!important}
+.jd-summary{display:flex;justify-content:space-between;align-items:center;padding:10px 14px 2px;font-size:.92rem}
+html body #workMonth #wmStats{padding:6px 9px;gap:6px}
+html body #workMonth #wmStats .wm-stat{border-radius:15px!important;padding:7px 4px}
+html[data-palette]:not([data-palette=original]) body #dock{background:linear-gradient(130deg,#fff1,transparent),#0a172bd9!important;border:1px solid #dbf8ff40!important;box-shadow:0 6px 28px #02081877,inset 0 1px 0 #fff2!important;border-radius:25px!important}
+html[data-palette]:not([data-palette=original]) body #dock button[aria-current=page]{color:var(--ice)!important;background:color-mix(in srgb,var(--ice) 15%,transparent)!important;box-shadow:inset 0 1px 1px #fff3!important}
+html[data-palette] body #settingsSpace .settings-categories button{padding:6px 2px;border-radius:16px;font-size:.84rem}
+html[data-palette] body #settingsSpace :is(.settings-categories,.jd-palettes,.jd-presets) button[aria-pressed=true]{color:var(--ice)!important;background:#fff1!important;border:1px solid var(--ice)!important}
+html body #settingsSpace #settingGroups>details{margin-bottom:9px;border-radius:18px!important}
+html body #settingsSpace #settingGroups>details>summary{font-size:.98rem;line-height:1.6}
+#jdLook{scroll-margin-top:75px}
+#jdLook label{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:7px 0;font-size:.9rem}
+#jdLook label :is(select,input[type=range]){width:47%;min-width:0}
+#jdLook input{accent-color:var(--ice)}
+#jdLook .primary{width:100%;margin-top:9px}
+.jd-look-preview{display:flex;justify-content:space-between;align-items:center;padding:15px;border-radius:18px;background:linear-gradient(125deg,var(--mist),var(--deep));border:1px solid #fff3;color:white}
+.jd-look-preview span{font-size:.82rem;color:var(--ice)}
+.jd-palettes,.jd-presets{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
+#jdLook :is(.jd-palettes,.jd-presets) button{min-width:0;padding:9px 0;border-radius:15px;font-size:.8rem;display:grid;gap:6px;justify-items:center}
+.jd-palettes i,.jd-presets i{display:block;width:26px;height:24px;border-radius:9px;border:1px solid #fff5;background:linear-gradient(125deg,var(--ice),var(--mist))}
+.jd-presets [data-form=crystal] i{border-radius:3px}
+.jd-presets [data-form=capsule] i{border-radius:19px}
+.jd-presets [data-form=adaptive] i{border-radius:15px 4px}
+.jd-presets i{background:#fff2}
+.jd-lit{position:relative;isolation:isolate;overflow:hidden}
+html[data-shine=true] body .jd-lit:after{content:""!important;display:block!important;position:absolute!important;inset:0!important;pointer-events:none!important;opacity:1!important;transform:none!important;background:radial-gradient(circle at var(--jx) var(--jy),#ffffff58,transparent 75px)!important;border-radius:inherit;z-index:4}
+@media(prefers-reduced-motion:no-preference){
+ html[data-shine=true][data-nextmotion=true]:not([data-eco=true]) :is(.wm-cell,.jd-palettes button,.jd-presets button,#dock button):active{transform:scale(.955);transition:transform 120ms ease-out}
+}
+html[data-palette]:not([data-palette=original]) body .top .top-inner .actions .quickOrb{background:radial-gradient(circle at 30% 12%,#ffffff6b,transparent 45%),linear-gradient(145deg,var(--mist),#0b172e)!important;color:var(--ice);box-shadow:inset 0 1px 1px #fff7,0 4px 10px #01061740;border:1px solid #ffffff35}
+html[data-palette]:not([data-palette=original]) body #settingsSpace :is(select,input[type=search],input[type=text]){background-color:#0b172b80!important;color:var(--text);border-color:#c4e7ff38}
+html #settingsSpace #jdLook{scroll-margin-top:12px}
+html #settingsSpace #jdLook .primary{margin-bottom:10px}
+html #workSpace #workMonth #wmDays .wm-cell[data-tone=empty] .wm-kind{display:none}
+html #workSpace #workMonth #wmDays [data-tone] .wm-numbers small{opacity:.9}
+html #workSpace #workMonth #wmDays [data-tone] .wm-numbers b{line-height:1.25}
+html #workMonth .rangeTools>div:empty{display:none}
+@media(max-width:370px){
+ html body #workMonth .wm-top{padding-inline:8px}
+ html body #workMonth .wm-top button{min-width:30px;padding-inline:4px}
+ html body #workMonth #wmDays{padding-inline:5px}
+ html body #workMonth #wmDays .wm-cell .jd-marker{font-size:8px}
+}

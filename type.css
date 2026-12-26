@@ -1,0 +1,23 @@
+body{font-stretch:var(--ty-width,100%);font-variant-ligatures:var(--ty-lig,normal);word-spacing:var(--ty-word,0)}
+body :is(p,.typeSample,.day-details){line-height:var(--ty-lh,1.55);text-align:var(--ty-align,start)}
+html body :is(.wm-numbers b,.schedule-number,.pay-front strong,.money-value,.mom33-unit strong,.shiftLive b){font-weight:var(--ty-nw,650);font-variant-numeric:tabular-nums;zoom:var(--ty-ns,1)}
+html body :is(.typeSample strong,h2,.money-value){opacity:var(--ty-alpha,1);color:var(--ty-color,inherit)}
+html[data-typefx="1"] :is(.typeSample strong,h2,.money-value){text-shadow:0 1px #fff7,0 3px 5px #0007}
+html[data-typefx="2"] :is(.typeSample strong,h2,.money-value){color:#b2bdcd;text-shadow:0 1px #121219}
+html[data-typefx="3"] :is(.typeSample strong,h2,.money-value){color:#e2c587}
+html[data-typefx="4"] :is(.typeSample strong,h2,.money-value){text-shadow:1px 0 #99c4d7,-1px 0 #5667a7}
+html[data-typefx="5"] :is(.typeSample strong,h2,.money-value){text-shadow:0 -2px 2px #000b,0 1px #fff6}
+html[data-typefx="6"] :is(.typeSample strong,h2,.money-value){text-shadow:0 2px #788290,0 4px 6px #111d}
+html[data-typefx="7"] :is(.typeSample strong,h2,.money-value){text-shadow:0 0 12px currentColor}
+html[data-typefx="8"] :is(.typeSample strong,h2,.money-value),html[data-typefx="9"] :is(.typeSample strong,h2,.money-value){background-image:linear-gradient(120deg,#aaa,#fff,#88b9c4,#eee);background-clip:text;color:transparent;background-size:180%}
+html[data-typefx="8"] :is(.typeSample strong,h2,.money-value){animation:shineText 5s infinite alternate}
+html[data-typefx="10"] :is(.typeSample strong,h2,.money-value){text-shadow:none;color:#b9b9be}
+html[data-typefx="11"] :is(.typeSample strong,h2,.money-value){text-shadow:1px 1px #777,2px 2px #555,3px 3px #333}
+@keyframes shineText{to{background-position:100%}}
+html[data-high=true] body :is(button,p,label,small,h1,h2,h3,summary,input,select,.money-value){color:white!important;background:#111!important;opacity:1!important;text-shadow:none!important}
+html[data-high=true] body :is(button,input,select){outline:1px solid #ccc;outline-offset:-1px}
+html[data-light=false] body [aria-current=date]{animation:none!important}
+html[data-eco=true] body *,html[data-eco=true] body *:before,html[data-eco=true] body *:after{transition:none!important;animation:none!important}
+#dock button.jdDue{position:relative}
+#dock button.jdDue:before{content:"";position:absolute;inset:5px 17% auto auto;width:6px;height:6px;background:#f3cb81;border-radius:50%;box-shadow:0 0 8px #e2ac68;pointer-events:none}
+.islandNow{font-variant-numeric:tabular-nums;min-width:min(215px,29vw)}
